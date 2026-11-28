@@ -1,0 +1,7 @@
+In numerical integration, Simpson's rules are several approximations for definite integrals, named after Thomas Simpson (Look at Kepler also). 
+The most basic of these rules, called Simpson's 1/3 rule. 
+If the 1/3 rule is applied to n equal subdivisions of the integration range [a, b], one obtains the composite Simpson's 1/3 rule. 
+Points inside the integration range are given alternating weights 4/3 and 2/3. 
+
+Simpsion's 3/8 rule, also called Simpson's second rule, requires one more function evaluation inside the integration range and gives lower error bounds, but does not improve the order of the error. 
+If the 3/8 rule is applied to n equal subdivisions of the integration range [a, b], one obtains the composite Simpson's 3/8 rule. 

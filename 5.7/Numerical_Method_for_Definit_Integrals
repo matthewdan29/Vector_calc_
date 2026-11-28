@@ -1,0 +1,18 @@
+Let us review two familiar techniques for approximating the value of ∫^(b)(sub(a)) f(x)dx. 
+The first of these is the trapezoidal rule. 
+We begin by partitioning the interval [a, b] into n equal subintervals. 
+Thus, we set 
+		(Look at file NMDI-1)
+
+The trapezoidal rule approximation T(sub(n)) is 
+
+		(Look at file NMDI-2)
+
+It is obtained by approximating the function f with n linear functions that pass through the pairs of points (x(sub(i - 1)), and (x(sub(i)), f(x(sub(i))))) for i = 1, ..., n. 
+Then the (net) area under the curve y = f(x) between x = a and x = b is approximated by the sum of the (net) areas under the graphs of the linear functions. 
+When f is nonnegative, the approximating areas are those of trapezoids - thus, the name for the method. 
+(See Figure 5.125)
+The key theoretical result concerning the trapzoidal rule is given by Theorem 7.1. 
+
+In particular, Theorem 7.1 shows that if f'' is bounded, that is, if |f''(x)| =< M for all x in [a, b], then |E(sub(n))| =< (b - a)³M/(12n²). 
+This inequality is very useful in estimating the accuracy of the approximation. 

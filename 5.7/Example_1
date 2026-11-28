@@ -1,0 +1,22 @@
+We approximate ∫^(1)(sub(0)) sin(x²)dx using the trapezoidal rule with n = 4. 
+Thus, we have 
+
+		(Look at file Example_1_insert_function_1)
+
+Note that the second derivative of sin(x²) is 2cos(x²) - 4x²sin(x²)so that, for 0 =< x =< 1, 
+
+	|2cos(x²) - 4x²sin(x²)| =< 2| cos(x²)| + 4x²|sin(x²)| =< 2 + 4 = 6
+
+Hence, using Theorem 7.1, 
+
+	|E₄| =< (1 - 0)³6/(12 * 4) = 1/32 = 0.03125
+
+Thus, the true value of the integral must be between 0.31598 - 0.03125 = 0.2847 (rounding to four decimal places) and 0.31598 + 0.03125 = 0.3473. 
+Of course, a more accurate approximation may be obtained by taking a finer partition (i,e., a larger value for n). 
+Another numerical technique for approximating the value of ∫^(b)(sub(a)) f(x)dx with which you may be familiar is Simpson's rule. 
+As with the trapezoidal rule, we partiton the interval [a, b] into equal subintervals, only now we require that the number of subintervals be even, which will write as 2n. 
+Thus, we take
+
+		(Look at file Example-1_insert_function_1)
+
+

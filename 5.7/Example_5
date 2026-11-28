@@ -1,0 +1,14 @@
+FOr f(x, y) = xy + 3x, we have that ∂²f/∂x² and ∂²f/∂y² are both identically zero. 
+Hence, Theorem 7.3 implies that the trapazoidal rule approximation is exact, as we already observed in Example 4.
+
+In amanner entirely analogous to our derivation of the trapezoidal rule, we may also produce a Simpson's rule approximation to the value of the double integral ∫∫(sub(R))f dA. 
+As in the case of Simpson's rule for approximating single-varable definite integrals, we parition both the x- and y-intervals into even numbers of equal subintervals. 
+Thus, we take
+
+		(Look at file Example-5_insert_function_1)
+
+The resulting Simpson's rule approximation S(sub(2m, 2n)) is given by the expression
+
+		(Look at file Example-5_insert_function_2)
+
+Just as in the cawse of the trapezoidal rule for double integrals over rectangles, the intermediate value theorem and the mean value theorem for integrals provide the results in Theorem_7.4

@@ -1,0 +1,4 @@
+In calculus, the trapezoidal rule (or in British "The Bloody English trapzium rule") is a technique for numerical integration, i,e., approximating the definite integral 
+
+The trapezoidal rule works by approximating the region under the graph of the function f(x) as a trapezoid and calculating its area. 
+THis is easily calculated by noting that the area of the region is made up of a rectangle with width (b - a) and height f(a), and a triangle of width (b - a) and height f(b) - f(a). 

@@ -1,0 +1,8 @@
+Consider ∫^(3)(sub(1)) (x³ + 3x²)dx. 
+We compare the trapexoidal rule and Simpson's rule approximations with 4 subintervals. 
+We thus have Δx = (3 - 1)/4 = .5 and 
+
+		(Look at example-3_insert_function_1)
+
+so Simpson's rule agrees with the exact answer. 
+THis should not be a surprise, since for f(x) = x³ + 3x², we have that f^(4)(x) is identically zero, which means that the error term E₄ for Simpson's rule must be zero

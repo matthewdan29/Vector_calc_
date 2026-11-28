@@ -1,0 +1,37 @@
+We approximate ∫^(2.2)(sub(2)) ∫^(2x)(sub(x))(x³ + y²)dydx by T(sub(2.4)). 
+We have 
+
+		(Look at file Example-7_insert_function_1)
+
+and, therefore, that 
+
+		(Look at file Example-7_insert_function_2)
+
+In this case, the exact answer is 
+
+		(Look at file Example-7_insert_function_3)
+
+In doing so, we obtain a counterpart formula to that of (8), namely, 
+
+		(Look at file Example-7_insert_function_4)
+
+Of course, we may also adapt Simpson's rule for use in the case of double integrals over elementary regions. 
+Moreover, we may derive similar methods for approximating triple integrals, as well.
+In pracitce, however, other methods are often used that lend themselves to computer implementation. 
+One such alternative technique is known as the Monte Carlo Method. 
+It is based on a result called the mean value theorem for double integrals: If f is a continuous function of two variables and D is a bounded and connected (i,e, one-piece) region in R², then there is a point P ∈ D such that
+
+		(Look at file Example-7_insert_function_5)
+
+Note that it follows that 
+
+		(Look at file Example-7_insert_function_6)
+
+so that, by Definition 6.1, we have that f(P) = [f](sub(avg)), the average (mean) value of f on D. 
+The Monte Carlo Method for approximating ∫∫(sub(D))f dA is a select n points P₁, ..., P(sub(n)) in D at random and compute the average value f of f on just these points: 
+
+		(Look at file Example-7_insert_function_7)
+
+If the area of D is in turn difficult to determine exactly, it too, may be estimated by situation D inside a rectangle R and selecting m points at random in R. 
+If r denotes the fraction of these points lying in D, then area D =(just about) r * (area of R). 
+In an analogous manner, we may give Monte Carlo approximations for triple integrals of functions of three variables defined over solid regions in space. 

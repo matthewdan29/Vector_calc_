@@ -1,0 +1,6 @@
+Suppose that f is a continuous function fefined on some bounded region D in the plane. 
+If D is a rectangle or an elementary region, then Theorem 2.10 enables us to calculate ∫∫(sub(D))fdA as an iterted integral. 
+However, the "partial antiderivatives" in the iterated integral may turn out to be impossible to determin in practice. 
+Nonetheless, an approximate value of ∫∫(sub(D))fdA may be entiredly acceptable for some purposes. 
+In this section, we discuss how we can adapt numerical methods for approximating definete integrals of functions of a single variable to give techniques for approximating double integrals. 
+

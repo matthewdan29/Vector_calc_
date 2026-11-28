@@ -1,0 +1,30 @@
+We can modify the methods for approximating double integrals over rectangles to approximate double integrals over more general regions. 
+Suppose first that D is an elementary region of type 1; that is, 
+
+	D = {(x, y) ∈ R² | γ(x) =< y =< δ(x), a =< x =< b}
+
+Then, if f is continuous on D, Theorem 2.10 tells us that
+
+	(Look at file ADPIER_insert_formula_1)
+
+To approximate this iterated integral with a version of, say, the trapezoidal rule, we need to partition the region D in a reasonable way. 
+We do so as follows. 
+First, we partition the x-interval [a, b] in the usual way: 
+
+	(Look at file ADPIER_insert_formula_2)
+
+Now, for a fixed x in [a, b], we partition the corresponding y-interval [γ(x), δ(x)] into n equal subintervals: 
+
+	(Look at file ADPIER_insert_formula_3)
+
+Note that now Δ and the partition numbers y₀,...,y(sub(n)) are all functions of x. 
+(See Figure 5.127)
+Then, by applying the trapezoidal rule first to the inner integral and then the outer one, we obtain
+
+	(Look at file ADPIER_insert_formula_4)
+
+The trapezoidal rule approximation is, thus, 
+
+	(Look at file ADPIER_insert_formula_5)
+
+

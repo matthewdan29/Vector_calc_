@@ -1,0 +1,15 @@
+We approximate the value of ∫^(6)(sub(3))∫^(2)(sub(1))(xy + 3x)dydx with T₃,₂. 
+Thus, the x-interval [3, 6] is partitioned using Δx = (6 - 3)/3 = 1 and the y-interval [1, 2] is partitioned using Δy = (2 - 1)/2 = 0.5. 
+See Figure 5.126 for the rectangle [3, 6] X [1, 2] with partition points marked
+Hene, we have 
+
+		(Look at file Example-4_insert_function-1)
+
+For comparison, we calculate the iterated integral directly: 
+
+		(Look at file Example-4_insert_function-2)
+
+In the derivation about of the trapezoidal rule we assumed that the function f was continuous. 
+Nonetherless, we may use formula (6) to approximate ∫∫(sub(R))fdA whenever f is integrable on R. 
+However, in order to make estimates of the accuracy of trapezoidal approximations, we must assume more about f, as the following result (whose proof involves use of the intermediate value theorem and the mean value theorem for integrals) indicates. 
+

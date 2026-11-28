@@ -1,0 +1,32 @@
+We compare approximations to the value of ∫^(0.5)(sub(0))∫^(1)(sub(0))e^(x + y)dydx using both the trapezoidal rule and Simpson's rule with four subintervals in each of the x- and y-intervals. 
+Thus, the x-interval [0, 0.5] is partitioned using Δx = (0.5 - 0)/4 = 0.125 and the y-interval [0, 0.5] is partitioned using Δy = (1 - 0)/4 = 0.25. 
+The trapezoidal rule gives 
+
+		(Look at file Example-6_insert_function_1)
+
+Note that ∂²/∂x² (e^(x + y)) = e^(x + y). 
+Theorem 7.3 says that there exist points (ζ₁, η₁) and (ζ₂, η₂) in the rectangle [0, 0.5] X [0, 1] such that 
+
+		(Look at file Example-6_insert_function_2)
+
+On the rectangle [0, 0.5] X [0, 1], the smallest possible value of e^(x + y) is e^(0 + 0) = 1 and the largest possible value is e^(0.5 + 1) = e^(1.5). 
+Hence, we must have 
+
+		(Look at file Example-6_insert_function_3)
+
+Hence, the true value of the double integral lies between 1.121944 - 0.0145888 = 1.10735 and 1.121944 - 0.003255 = 1.11869
+On the other hand, Simpson's rule gives
+
+		(Look at file Example-6_insert_function_4)
+
+In this case, we note that ∂⁴/∂x⁴(e^(x + y)) = ∂⁴/∂y⁴ (e^(x + y)), so, as before, the minimum and maximum values of these partial derivatives on [0, 0.5] X [0, 1] are, respectively, 1 and e^(1.5). 
+Therefore, Theorem 7.4 implies that 
+
+		(Look at file Example-6_insert_function_5)
+
+Hence, the true value of the double integral lies between 1.114711 - 0.0000516688 = 1.11466 and 1.114711 - 0.0000115289 = 1.1147/ 
+For comparison, we may calculate the iterated integral exactly: 
+
+		(Look at file Example-6_insert_function_6)
+
+Thus, we see that Simpson's rule gives a highly accurate approximation with a ver coarse partition

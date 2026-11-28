@@ -1,0 +1,34 @@
+Now let f be a function of two variables that is continuous on the rectangle R = [a, b] x [c, d] in R². 
+We adapt the previous ideas to provide methods for approximating the value of the double integral ∫∫(sub(R))fdA. 
+Because we assume that f is continuous on R, Fubini's theorem applies to given 
+
+		(Look at file ADIR_insert_function-1)
+
+In the inner integral ∫^(d)(sub(c))f(x, y) dy of the iterated integral in (3), the variable x is held constant. 
+Therefore, we may approcimate this integral using the trapezoidal rule of Theorem 7.1. 
+We obtain
+
+		(Look at file ADIR_insert_function-2)
+
+Now use the trapezoidal rule again on each integral appearing on the right. 
+This means that, for j = 0, ..., n, 
+
+		(Look at file ADIR_insert_function-3)
+
+Putting (4) and (5) together, we obtain
+
+		(Look at file ADIR_insert_function-4)
+
+
+Therefore, the trapezoidal rule approximation T(sub(m, n)) to ∫∫(sub(R))fdA is 
+
+		(Look at file ADIR_insert_function-5)
+
+The expression appearing in (6) is not too memorable as it stands. 
+However, we may interpret it as follows: 
+
+		(Look at file ADIR_insert_function-6)
+
+where
+
+		(Look at file ADIR_insert_function-7)
