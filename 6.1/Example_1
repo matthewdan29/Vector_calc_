@@ -1,0 +1,21 @@
+Let x:[0 2π] -> R³ be the helix x(t) = (cos(t), sin(t), t) and let f(x, y, z) = xy + z. 
+We compute 
+
+		(Look at file Example-1_insert_function-1)
+
+from the double-angle formula. 
+Thus, 
+
+		(Look at file Example-1_insert_function-2)
+
+Given the discussion preceding the formal definition of the scalar line integral, it is both convenitent and appropriate to view the notation ∫(sub(x))fds as suggesting that the line integral represents a sum of values of f along x times "infinitesimal" pieces of arclength of x. 
+Definition 1.1 is made only for paths x in R³ and functions f defined on domains in R³. 
+Nonetheless, for arbitrary n, we may certainly use the definite integral 
+
+		(Look at file Example-1_insert_function-3)
+
+
+where x is a C¹ path in R'' and f is an appropriate function of n variables. 
+We call this definite integral the scalar line integral as well (and maintain the notation ∫(sub(x))f ds) and rely on the context to make clear the dimensionality of the situation. 
+Also, if x is not of class C¹, but only "piecewise C¹" (meaning that x can be broken into a finite number of segments that are individually of class C¹), then we may still define the scalar line integral ∫(sub(x))f ds by breaking it up in a suitable manner. 
+A similar technique must be used if f(x(t)) is only piecewise continuous. 

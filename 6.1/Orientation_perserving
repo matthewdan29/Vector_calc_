@@ -1,0 +1,3 @@
+Let A be a nonsinglular linear mapping of vector space R^n to R^n. 
+This mapping is orientation-perserving if its determinant is positive. 
+For instance, in R³ a rotation around the Z Cartesian axis by an angle α is orientation-perserving

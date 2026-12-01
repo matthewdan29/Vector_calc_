@@ -1,0 +1,8 @@
+Now we see how to integrate a vector field along a path. 
+Again, let x: [a, b] -> R'' be a class C¹. 
+(n will be 2 or 3 in the examples that follow)
+Let F be a vector field defined on a subset X of R'' such that X contains the image of x. 
+Assume that F varies continuously along x. 
+
+We caution you to be clear about notation. 
+In the vector line integral ∫(sub(x))F * ds, the differential term ds should be thought of as a vector quantity (namely, the "differential" of position along the path), whereas in the scalar line integral ∫(sub(x))f ds, the differential term ds is a scalar quantity (namely, the differential of arclength)

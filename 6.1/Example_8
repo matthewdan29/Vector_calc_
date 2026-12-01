@@ -1,0 +1,24 @@
+Let F = xi + yj, and consider the following three paths between (0, 0) and (1, 1): 
+
+		x(t) = (t, t)		0 =< t =< 1, 
+		y(t) = (2t, 2t)		0 =< t =< 1/2
+and 	
+		z(t) = (1 - 1, 1 - t)	0=< t =< 1
+
+
+The three paths are all reparametrizations of one another; x, y, and z all trae the line segment between (0, 0) and (1, 1) - x and y from (0, 0) to (1, 1) and z from (1, 1) to (0, 0). 
+We can compare the values of the line integrals of F along these paths: 
+
+		(Look at file Example-8_insert_function_1)
+
+
+The results of these calculations are just what Theorem 1.5 predicts, since y is an orienation-preserving reparametrization of x and z is an orientation-reversing one. 
+
+The significance of Theorem 1.4 and 1.5 is not merely that they allow us occasionally to predict the results of line integral computations but also that they enable us to define line integrals over curves rather than over parametrized paths. 
+To be more explicit, we say that a piecewise C¹ path x:[a, b] -> R^n is closed if x(a) = x(b). 
+We say that the path x is simple if it has no self-intersections, that is, if x is one-one on [a, b], except possibly that x(a) may equal x(b). 
+Then, by a curve C, we now mean the image of a path x:[a, b] -> R^n that is one-one except possibly at finitely many points of [a, b]; the (nearly) one-one path x will be called a parametrization of C. 
+Additionally, we will refer to the curve C as being closed or simpled if it has a corresponding parametrization that is closed or simple. 
+(See Figure 6.9)
+It is a fact (whose proof we omit) that if x and y are both parametrizations of the same simple curve C, then they mush be reparametrizations of each other. 
+

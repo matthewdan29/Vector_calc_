@@ -1,0 +1,21 @@
+If x:[a, b] -> R^n is any C¹ path, then we may define the opposite path x(sub(opp)):[a, b] -> R^n by
+
+		(Look at file Example-7_insert_function-1)
+
+In addition to reversing orientation, a reparametization of a path can change the speed. 
+This follows readily from the chain rule: If y = x ∘ u, then
+
+		(Look at file Example-7_insert_function-2)
+
+
+So the veloicty vector of the reparametrization y is just a scalar multiple (nameily, u'(t)) of the velocity vector of x. 
+In particular, we have 
+
+		(Look at file Example-7_insert_function-3)
+
+
+Since u is one-one, it follows the either u'(t) => 0 for all t ∈ [a, b] or u'(t) =<  for all t ∈ [a, b]. 
+The first case occurs precisely when y is orientation-perserving and the second when y is orientation-reversing. 
+How does the line integral of a function or a vector field along a path differ from the line integral (of the same function or vector field) along a reparametrization of a path?
+Not much at all. 
+The precise results are stated in Theorems 1.4 and 1.5. 

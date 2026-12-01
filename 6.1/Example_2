@@ -1,0 +1,11 @@
+Let f(x, y) = y - x and let x:[0, 3] -> R² be the planar path
+
+		(Look at file EXample_2_insert_function_1)
+
+Hence, x is piecewise C¹ (See Figure 6.2); the two path segments defined for t in [0, 1] and for t in [1, 3] are each of class C¹. Thus,
+
+		(Look at file EXample-2_insert_function_2)
+
+Hence, 
+
+		(Look at file example-2_insert_function_3)

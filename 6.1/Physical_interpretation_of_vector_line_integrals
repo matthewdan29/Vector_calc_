@@ -1,0 +1,3 @@
+Physical interpretation of vector line integrals. 
+Consider F to be a force field in space. 
+Then ∫(sub(x))F * ds may be taken to represent the work dont by F on a particle as the particle moves along the path x. 

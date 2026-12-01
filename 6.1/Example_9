@@ -1,0 +1,36 @@
+The ellipse x²/25 + y²/9 = 1 shown in Figure 6.10 is a simple, closed curve that may be parametrized by either 
+
+		x:[0, 2π] -> R², 	x(t) = (5cos(t), 3sin(t))
+
+or by 
+
+		y:[0, π] -> R², 	y(t) = (5cos(2)(π - t), 3sin(2)(π - t)), 
+
+since both paths have the ellipse as image and each map is one-one, except at the endpoints of their prespective domain intervals. 
+Note that y is a reparametrization of x. 
+
+However, the path
+
+		z:[0, 6π] -> R², 	z(t) = (5cos(t), 3sin(t))
+
+is not a parametrization of the ellipse, since it traces the ellipse three times as t increases from 0 to 6π. 
+That is, z is not one-one on (0, 6π)
+
+Simple curves, whether closed or not, always have two orientations that correspond to the two possible directions of travel along any parametrizing path. 
+(See Figure 6.11)
+We say that a simple curve C is oriented if a choice of orientation is made. 
+The reason for the preceding terminology is that if C is a (piecewise C¹) simple curve, we may unambiguously define the scalar line integral of a continuous function f over C by 
+
+		(Look at file Example-9_insert_function-1)
+
+where x is any parametrization of C. 
+Theorem 1.4 guarantees that the choice of how to parametrize C will not matter. 
+On the other hand, we can define the vector line integral only for oriented simple curves. 
+If an orientation for C is chosen and x:[a, b] -> R^n is a parametrization of C that is consistent with this orientation, then we define the vector line integral of a continuous vector field F over C by 
+
+		(Look at file Example-9_insert_function-2)
+
+Theorem 1.5 shows that this definition is independent of the choice of parametrization of C, as long as it is made consistently with the given orientation. 
+Indeed, if C^(-) denotes the same curve as C, only oriented in the opposite way, then C^(-) is parametrized by x(sub(opp)) (where x parametrized C) and we have, by Theorem 1.5, 
+
+		(Look at file Example-9_insert_function-3)

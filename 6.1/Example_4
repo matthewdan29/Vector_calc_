@@ -1,0 +1,36 @@
+The circle x² + y² = 9 may be parameterized by x = 3cos(t), y = 3sin(t), 0 =< t =< 2π. 
+Hence, a unit tangant vector is 
+
+		(Look at file Example-4_insert_function-1)
+
+This quantity will always be negative on the circle, so we expect the circulation to be negative. 
+In particular, we have 
+
+		(Look at file Example-4_insert_function-2)
+
+Next, suppose that x(t) = (x(t), y(t), z(t)), a =< t =< b, is a C¹ path and 
+
+		(Look at file Example-4_insert_function-3)
+
+Recall that the differentials of x, y, and z are 
+
+		dx = x'(t)dt,  dy = y'(t)dt,  dz = z'(t)dt. 
+
+Hence, 
+
+		(Look at file Example-4_insert_function-4)
+
+The integral 
+
+		∫(sub(x)) M dx + N dy + P dz 
+
+is a notational alternative to ∫(sub(x)) F * ds. 
+Indeed, the former is defined by the latter. 
+The integral 
+
+		∫(sub(x)) M dx + N dy + P dz
+
+is commonly referred to as the differential form of the line integral. 
+(In fact, the expression M dx + N dy + P dz is itself called a differential form.)
+It emphasizes the component functions of the vector field F and arises regularlyy in applications. 
+Be sure to interpret M dx + N dy + P dz carefully: It should be evaluated using the parametric equations for x, y, and z that come from the paht x. 

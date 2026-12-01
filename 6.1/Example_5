@@ -1,0 +1,10 @@
+We compute 
+
+		∫(sub(x)) (y + z)dx + (x + z)dy + (x + y)dz, 
+
+where x is the path x(t) = (t, t², t³) for 0 =< t =< 1. 
+Along the path, we have x = t, y = t², and z = t³ so that dx = dt, dy = 2t dt, and dz = 3t³ dt. Therefore, (I know It would of been easier to read if I just took the picture but I like the act to typing it out makes you really read what you doing)
+
+		(Look at file Example_5_insert_function-1)
+
+

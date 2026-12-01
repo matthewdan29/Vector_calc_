@@ -1,0 +1,20 @@
+If we have a scalar line integral ∫(sub(c))f ds, or a vector line integral ∫(sub(c))F * ds, and a suitable parametrization x of C, then Definitions 1.1 and 1.2 enable the evaluation of the line integrals by means of definite integrals in the parameter variable. 
+These definite integrals may be difficult - or even impossible - to evaluate exactly, so we might need to resort to a numerical method (such as the trapezoidal rule or Simpson's rule) to approximate the value of the integral. 
+
+If a (vector) line integral is given in differential form as ∫(sub(c))M dx + N dy + P dz (or as ∫(sub(c)) M dx + N dy if we are working in R²), then we can give numerical approximations without resorting to any parametrization as follows. 
+First, choose points x₀, x₁, .., x(sub(n)) along C, where x₀ is the initial point and x(sub(n)) is the terminal point. 
+(See Figure 6.13)
+For k = 0,...,n, let us write 
+
+		x(sub(k)) = (x(sub(k)), y(sub(k)), z(sub(k)))
+
+and, for k = 1, ..., n, let 
+
+		(Look at file NE_Line_Integrals_function-1)
+
+Besides the approximation given in (6), we may also use a version of the trapezoidal rule adapted to the case of lineintegrals.
+In particular, the trapezoidal rule approximation T(sub(n)) to the line integral∫(sub(c))M dx + N dy + P dz is 
+
+		(Look at file NE_Line_Integrals_function-2)
+
+Similar (and shorter) formulas, analoguos to (6) and (7), may be given to approximate the two-dimensional line integral ∫(sub(c))M dx + N dy; we will not state them explicitly

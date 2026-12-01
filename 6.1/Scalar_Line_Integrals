@@ -1,0 +1,36 @@
+To begin, we find a way to integrate a function (a scalar field) along a path. 
+Let x:[a, b] -> R³ be a path of class C¹. 
+Let f:X ⊆ R³ -> R be a continuous function whose domain X contains the image of x (so that the composite f(x(t)) is defined.)
+As has been the case with every other integral, the scalar line integral is a limit of appropriate Riemann summs. 
+Let
+
+	(Look at file SLI_insert_function_1)
+
+be a partition of [a, b]. 
+Let t*(sub(k)) be an arbitrary point in the kth subinterval [t(sub(k - 1)), t(sub(k))]
+
+	(Look at file SLI_insert_function_2)
+
+where ΔS(sub(k)) = ∫^(t(sub(k)))(sub(t(sub(k - 1)))) ||x'(t)||dt is the length of the kth segment of x (i.e., the portion of x defined for t(sub(k - 1)) =< t =< t(sub(k))). 
+If we think of the image of the path x as representing an idealized wire in space and f(x(t*(sub(k)))) as the electrical charge density of the wire at a "test point" x(t*(sub(k))) in the kth segment, then the product f(x(t*(sub(k))))ΔS(sub(k)) approximates the charge contributed by the segment of curve, and the sum in (1) approximates the total charge of the wire. 
+(See Figure 6.1)
+To find the actual charge on the wire, it is reasonable to take a limit as the curve segments become smaller; that is, 
+
+		(Look at file SLI_insert_function_3)
+
+since x is of class C¹. 
+
+The mean value thoerem for integrals¹ tells us that there is some number t**(sub(k)) in [t(sub(k - 1)), t(sub(k))] such that
+
+		(Look at file SLI_insert_function_4)
+
+(Here Δt(sub(k)) denotes t(sub(k)) - t(sub(k - 1)))
+Since t*(sub(k)) is an arbitrary point in [t(sub(k - 1)), t(sub(k))], we may take it to be equal to t**(sub(k)). 
+Therefore, by substituting for ΔS(sub(k)) in equation (2), and letting t**(sub(k)) equal t**(sub(k)), we have 
+
+		(Look at file SLI_insert_function_5)
+
+This last results prompts the definition 1.1
+
+
+		

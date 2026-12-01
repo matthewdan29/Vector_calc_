@@ -1,0 +1,6 @@
+In probability thoery and statistics, the Bernoulli distribution, named after Swiss mathematician Jacob Bernoulli, is the discrete probability distriubtion of a random varibale which takes the value 1 with probability p and value 0 with probability q = 1 - p. 
+Less formally, it can be thought of as a model for the set of possible outcomes of any single experiment that asks a yes-no question. 
+Such questions lead to outcomes that are Boolean-valued: a single bit whose value is success/yes/true/one with probability p and failure/no/false/0 with probability q. 
+It can be used to represent a (possibly biased) coin toss where 1 and 0 would represent "heads" and "tails", respectively, and p would be the probability of thecoin leanding on heads (or vice versa where 1 would represent tails and p would be the probability of tails)
+In particular, unfair coins would have p != 1/2. 
+The Bernoulli distribution is a special case of the binomial distribution where a single trail is conducted (son n would be 1 for such binomial distribution)

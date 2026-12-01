@@ -1,0 +1,25 @@
+The path
+
+	x(t) = (1 + 2t, 2 - t, 3 + 5t),  0 =< t =< 1, 
+
+traces the line segment from the point (1, 2, 3) to the point (3, 1, 8).
+So does the path 
+
+	y(t) = (1 + 2t², 2 - t², 3 + 5t²),  0 =< t =< 1. 
+
+We have that y is a reparametrization of x via the change of variable u(t) = t², but in this case u maps [-1, 1] onto [0, 1] in a way that is not one-one. 
+On the other hand, 
+
+	w(t) = (3 - 2t, 1 + t, 8 - 5t), 0 =< t =< 1, 
+
+is a reparametrization of x. 
+We have w(t) = x(1 - t), so the function u:[0, 1] -> [0, 1] given by u(t) = 1 - t provides the change of variable for the reparametrization. 
+Geometrically, w traces the line segment between (1, 2, 3) and (3, 1, 8) in the opposite direction to that of x. 
+
+If y:[x, d] -> R^n is a reparametrization of x:[a, b] -> R^n via the change of variable u:[c, d] -> [a, b], then since u is one-one, onto, and continuous, we must have either
+
+	(i) u(c) = a and u(d) = b, or 
+	(ii) u(c) = b and u(d) = a. 
+
+In the first case, we say that y (or u) is orientation-perserving and, in the second case, that y (or u) is orientation-reversing. 
+The idea is that if y is an orientation-perserving reparametrization, then y traces out the same image curve in the same direction that x does, and if y is orientation-reversing, it traces the image in the opposite direction. 

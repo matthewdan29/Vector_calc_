@@ -1,0 +1,26 @@
+Let F be the radial vector field on R³ given by F = xi + yj + zk and let x:[0, 1] -> R³ be the path x(t) = (t, 3t², 2t³).
+Then x'(t) = (1, 6t, 6t²), and so 
+
+		(Look at file Example-1_insert_formula-1)
+
+As with scalar line integrals, we may define ∫(sub(x))F * ds when x is only a piecewise C¹ path by breaking up the integral in a suitable manner. 
+Definition 1.2 is importantt for the following reason: 
+
+		(Look at file Physical_interpretation_of_vector_line_integrals)
+
+To justify this interpretation, firsst recall that, if F is a constant vector field and x is a straight-line path, then the work done by F in moving a paritcle from one point along x to another is given by 
+
+		Work = F * Δs 
+
+where Δs is the displacement vector from the initial to the final position. 
+(See Figure 6.3)
+In general, the path x need not be straight and the force field F may not be constant along x. 
+Nonetheless, along a short segment of path, x is nearly straight and F is roughtly constant, by continuity. 
+Partition [a, b] as usual (i.e., take a = t₀ < ... < t(sub(k)) < ... < t(sub(n) = b) and focus on the kth segment.
+See Figure 6.4
+
+		(Look at file Example-3_insert_formula-2)
+
+Therefore, it makes sense to take the limit as all the Δt(sub(k))'s tend to zero and define the total work by 
+
+		(Look at file Example-3_insert_formula-3)

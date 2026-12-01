@@ -1,0 +1,19 @@
+Let C be the upper semicircle of radius 2, centered at (0, 0) and oriented counterclockwise from (2, 0) to (-2, 0). 
+Then we may calculate ∫(sub(c)) (x² - y² + 1)ds by choosing any parametrization for C. 
+For instance, we may parametrize C by 
+
+		x(t) = (2cos(t), 2sin(t)), 		0 =< t =< π
+
+or by 
+
+		y(t) = (-2cos(2t), -2sin(2t)), 		π/2 =< t =< 0
+
+(Note that y(t) = x(2t + π))
+Then 
+
+		(Look at file Example-10_insert_function-1)
+
+by the double-angle formula. 
+Similarly, we check 
+
+		(Look at file Example-10_insert_function-2)

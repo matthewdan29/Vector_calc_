@@ -1,0 +1,32 @@
+Let C be the ellipse x² + 4y² = 4, oriented counterclockwise. 
+(See Figure 6.14)
+We approximate ∫(sub(c)) y² dx + x dy using the (two-dimensional version of) the trapezoidal rule (7)
+
+To make this approximation, let 
+
+	x₀ = (2, 0), x₁ = (0, 1), x₂ = (-2, 0), x₃ = (0, -1), x₄ = (2, 0)
+
+Then we have 
+
+		Δx₁ = Δx₂ = -2, Δx₃ = Δx₄ = 2; 
+
+		Δy₁ = 1, Δy₂ = Δy₃ = -1, Δy₄ = 1
+
+
+Hence, from (7), we compute 
+
+		(Look at file Example-12_insert_function-1)
+
+
+From this we see that our approximation is quite rough. 
+It can be improved by increasing n while taking smaller values of Δx(sub(k)) and Δy(sub(k)). 
+For instance (See Figure 6.15), if we let 
+
+		(Look at file Example-12_insert_function-1)
+
+
+Therefore, ∫(sub(c)) y² dx + x dy is also approximated by 
+
+		(Look at file Example-12_insert_function-2)
+
+Although still rough, this represents a better approximation. 

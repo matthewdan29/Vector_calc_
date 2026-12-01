@@ -1,0 +1,12 @@
+Since the unit tangent vector to a path depends on the geometry of the underlying curve and not on the particular parametrization, we might expect the line integral likewise to depend only on the image curve. 
+We shall see precisely to what degree this observation is ture generally for both vector and scalar line integrals. 
+We begin with an example. 
+Consider the following two paths in the plane: 
+
+		(Look at file Effect_of_Reparametrization_1)
+
+It is not difficult to see that both x and y trace out a circle once in a counterclockwise sense. 
+In fact, if we let u(t) = 2t, then we see that y(t) = x(u(t)). 
+That is, the path y is nothing more than the path x together with a change of variables, which suggests the following general Definition of 1.3
+
+Reflecting on Definition 1.3 should convince you that any reparametrization of a path must have the same underlying image curve as the original path. 

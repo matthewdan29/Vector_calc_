@@ -1,0 +1,36 @@
+Let C be the line segment from (0, 0, 0) to (2, 2, 2), and consider the line integral ∫(sub(c)) y√(1 + x³)dx + e^(-xz) dy + cos(z²)dz. 
+The standard parametrization of the line segment C by 
+
+		{ x = t
+		{ y = t		0 =< t =< 2
+		{ z = t
+
+
+enables us, in theory, to evaluate the line integral above by evaluating the one-variable integral 
+
+		(Look at file Example-12_insert_function-4)
+
+
+Unfortunately, we cannot do so exACTLY (i.e.m by means of the fundamental theorem of calculus, since an antiderivative of the integrand cannot be found in terms of elementary functions).
+Instead, we provide approximations using formulas (6) and (7). 
+
+Let n = 4. 
+If we choose points along C that are regularly spaced, then we have 
+
+		(Look at file Example-12_insert_function-5)
+
+To calculate an approximation using formula (6), we can, for example, let
+
+		(Look at file Example-12_insert_function-6)
+
+and so formula (6) tells us that 
+
+		(Look at file Example-12_insert_function-7)
+
+Using the trapezoidal rule formula (7), we may also approximate the line intelgral by 
+
+		(Look at file Example-12_insert_function-8)
+
+As was the case in Example 12(this is still the file called Example_12), because of the small number of smapling points used, formulas (6) and (7) provide relatively crude approximations. 
+
+

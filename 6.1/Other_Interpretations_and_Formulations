@@ -1,0 +1,35 @@
+Suppose x:[a, b] -> R'' is a C¹ path with x'(t) != 0 for a =< t =< b. 
+Recall from 3.2 that we define the unit tangent vector T to x by normalizing the velocity: 
+	
+			T(t) = x'(t)/||x'(t)||
+
+We may insinuate this tangent vector into the vector line integral as follows: From Definition 1.2, we have
+
+
+			(Look at file OIF_insert_Function_1)
+
+Since the dot product F * T is a scalar quantity, we have written the original vector line integral as a scalar line integral. 
+We also see that ∫(sub(x)) F * ds represents the (scalar) line integral of the tangential component of F along the path - that is, how much of the vector field the underlying curve actually "sees" (See Figure 6.5)
+An important interpretation of the vector line integral occurs when x is a closed path (i.e., when x(a) = x(b)). 
+In this circumstance, the quantity ∫(sub(x)) F * ds is called the circulation of F along. 
+To understand this idea better, suppose that F represents the velocity vector field of a fluid. 
+Consider the amount of fluid moved tangentially along a small segment of the path x during a brief time interval Δτ. 
+(We use τ to denote time here so as not to conflict with the use to t for the parameter variable of the path x)
+Since F * T gives the tangential conmponent of F, we have that 
+
+		(Look at file OIF_insert_function_2)
+
+where Δs is the length of the segment of the closed path x. 
+(See Figure 6.6)
+Formual (4) is only approximate because the segment of the path need not be completely straight (so that T(t) may not be a constant vector), and also because the vector field F need not be constant over the segment of the path. 
+If we divide the term in (4) by Δτ, then the average rate of transport along the segement during the time interval Δτ is (F(x(t)) * T(t))Δs. 
+If we not partition the closed path x into finitely many such small segments and sum the contributions of the form (F(x(t)) * T(t)) Δs for each segment, then let all the lengths Δs tent to zero, we find that the average rate of fluid moved, denoted ΔL/Δτ, is given approximately by 
+
+		(Look at file OIF_insert_function_3)
+
+
+Finally, if we let Δτ -> 0, we may define the (instantaneous) rate of fluid moved, dL/dτ, to be 
+
+		(Look at file OIF_insert_function_4)
+
+which is what we have called the circulation
