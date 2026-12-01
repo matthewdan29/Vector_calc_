@@ -1,0 +1,14 @@
+			(∫" means the closed curves symbol)
+Consider ∫"(sub(c)) -y dx + x dy, where C is the circle of radius a (i.e., the boundary of the disk D of radius a), oriented counterclockwise as shown in Figure 6.20. 
+Although we can readily parametrize C and thus evaluae the line intergral, let us employ Green's theorem instead: 
+
+		(Look at file Example-2-insert_function_1)
+
+The rightmost expression is twice the area of a disk of radius a. 
+In this case, the double integral is much easier to consider than the line integral 
+
+The use of Green's theorem in Example 2 can be put in a much more general setting: Indeed, if D is any region to which Green's theorem can be applied, then, orienting ∂D appropriately, we have 
+
+		(Look at file Example-2-insert_function_2)
+
+Thus, we can calculate the area of a region (a two-dimensional notion) by using line integrals (a one-dimensional construction)!

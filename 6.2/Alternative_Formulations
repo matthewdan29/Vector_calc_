@@ -1,0 +1,25 @@
+We rewrite the line integral - double integral formula appearing in the statement of Theorem 2.1 (Green's theorem) in two ways. 
+These reformulations generalize to higher dimensions and provide some additional insight in interpreting the geomentric significance of Green's theorem. 
+
+Tho begin, consider a C¹ vector field
+
+		F = M(x, y)i + N(x, y)j 
+
+to be defined on R³ by taking its k-component to be zero. 
+Then, if we compute the curl of F, we find
+
+		(Look at file AF_insert_function_1)
+
+To understand this result, visualize the plane region D as sitting in the xy-plane in R³. 
+(See Figure 6.22)
+The vector k is a unit vector normal to D, and ∫∫(sub(D))(∇ X F) * kdA is the double integral of the component of the curl of F normal to D. 
+Since the line integral ∫"(sub(∂D))F * ds is the circluation of F along ∂D (see 6.1), the equation of Proposition 2.2 tells us that, under suitable hypotheses, the circulation of a vector field F along the boundary of a plane region is equal to the total (or net) "infinitesimal rotation" of F over the entire region. 
+(See also 3.4 where the curl of a vector field is given an intuitive interpretation in terms of roation - or wait until 7.3 when the notion of culr measuring roation of a vector field is explained more precisely)
+This result generalizes to Stokes's thoerem in R³. 
+Stokes's theorem relates the integral of the component of the curl of a three-dimesional vector field F That is normal to a surface in R³ to the line integral of F over the boundary curves of the surface. 
+Next, we reformulate Green's theorem in another way. 
+Once again, assume that D is a region in R² to which Green's theorem applies and that its boundary curves are oriented appropriately. 
+At each point along the C¹ segments of ∂D and points away from the region D. 
+(We call n the outward unit normal vector to D. 
+See Figure 6.23)
+Then we can demonstrate the Theorem 2.3

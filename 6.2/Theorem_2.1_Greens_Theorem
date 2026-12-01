@@ -1,0 +1,12 @@
+Theorem 2.1 (Green's Theorem) 
+
+Let D be a closed, bounded region in R² whose boundary C = ∂D consists of finitely many simple, closed, piecewise C¹ curves. 
+Orient the curves of C so that D is on the left as one traverses C. 
+(See Figure 6.18)
+Let F(x, y) = M(x, y)i + N(x, y)j be a vector field of class C¹ throughout D. 
+Then 
+
+		(Look at file Theorem_2.1_insert_function_1)
+
+
+(The symbol of the intergral with a circle around it with a sub C indicates that the line integral is taken over one or more closed curves)

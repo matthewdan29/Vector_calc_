@@ -1,0 +1,12 @@
+Using formula (1), we comupute the area inside the ellipse x²/a² + y²/b² = 1 (Figure 6.21)
+
+The ellipse itself may be parametrized counterclockwise by 
+
+		{ x = a cos(t)
+		{ y = b sin(t)			0 =< t =< 2π
+
+Once again, using formula (1), we find that the area inside the ellipse is 
+
+		(Look at file Example-3-insert_function-1)
+
+
