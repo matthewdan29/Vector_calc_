@@ -1,0 +1,70 @@
+We establish Green's theorem (Theorem 2.1) in three major steps. 
+The first two steps consist of proofs of speical cases of Thoerem 2.1. 
+The third step is an outline of how the special cases may be used to provide a full proof of the general case. 
+As a result, we fall short of a complete, rigorous proof of the very general version of Green's theorem stated in Theorem 2.1. 
+However, what we do prove makes use of the important geometric ideas of multiple integration and line integrals, and what we do not prove is rather technical. 
+
+	Step 1) We establish Green's theorem when D is an elementary region in R² of type 3. 
+Thus, D can be described in two ways (See Figure 6.25): 
+
+		(Look at Proof_of_Green_1)
+
+The first descriptiong of D is as a type 1 elementary region; the second is a type 2 region. 
+(Recall that a type 3 region is one that is of both type 1 and type 2)
+We assume that the functions α, β, γ, and δ are all continuous and piecewise C¹. 
+Viewing D as a type 1 elementary region, we evaluate part of ∫"(sub(∂D))M dx + N dy, namely, ∫"(sub(∂D))M dx. 
+Note that ∂D consists of a lower curve C₁ and an upper curve C₂. 
+If we parametrize these curves as follows: 
+
+		(Look at Proof_of_Green_2)
+
+then C₂ is oriented opposite to the desired orientation shown in Fiugre 6.25. 
+Bearing this in mind, we compute 
+
+		(Look at Proof_of_Green_3)
+
+
+Now we compare the calculation of ∫"(sub(∂D))M dx with that of ∫∫(sub(D)) -(∂M/∂y)dA. 
+We have 
+
+		(Look at Proof_of_Green_4)
+
+In an analogous manner, we can show 
+
+		(Look at Proof_of_Green_5)
+
+by viewing D as a type 2 elementary region. 
+We omit the details, except to say that both the line integral and the double integral can be shown to be equal to 
+
+		(Look at Proof_of_Green_6)
+
+
+
+	Step 2) Now suppose that D is not an elementary region of type 3, but that it can be subdivided into finitely many type 3 regions D₁, D₂,...,D(sub(n)) in such a way that these subregions overlap at most two at a time and only along common boundaries. 
+Such a region D would look something like the one shownin Figure 6.26. 
+By Step 1, Green's theorem holds for each subregions. 
+Hence, we have 
+
+		(Look at Proof_of_Green_7)
+
+At this point, it is tempting to conclude immediately that the dum of the line integrals in equation (3) is ∫"(sub(∂D))M dx + N dy. 
+However, ∂D(sub(i)) that is not part of ∂D is part of exactly one other ∂D(sub(j)). 
+Moreover, this overlapping portion is given one orientation by ∂D(sub(i)) and the opposite orientation by ∂D(sub(j)). 
+When we take the sum of the line integrals in equation (3), any contributions arising from the components of the ∂D(sub(i))'s that are in the interior of D will cancel in pairs. 
+(See Figure 6.27)
+Therefore, 
+
+		(Look at Proof_of_Green_8)
+
+
+Green's theorem is established in this case. 
+
+	Step 3) Unfortunately, not all regions described in the statement of Theorem 2.1 can be subdivided into finitely many elementary regions of type 3. 
+Here is an outline of what we might do to prove Green's theorem in such generality. 
+First, we claim (without proof) that for regions D described in the statement of Theorem 2.1 we can produce a sequence of regions D₁, D₂, ..., D(sub(n)),..., whose "limit" as n -> ∞ is D and such that each D(sub(n)) can be subdivided into finitely many type 3 elementary regions. 
+Next, we claim that ∂D(sub(n)) -> ∂D as n -> ∞. 
+Finally, we need to prove that, as n -> ∞, 
+
+		(Look at file Proof_of_Green_9)
+
+Since Green's theorem holds for each D(sub(n)) (by Steps 1 and 2), we are done.²

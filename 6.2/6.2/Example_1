@@ -1,0 +1,25 @@
+Let F = xyi + y²j and let D be the first quadrant region bounded by the line y = x and the parabola y = x². 
+We verify Green's theorem in this case. 
+The region D and its boundary are shown in Figure 6.19. 
+∂D is oriented counterclockwise, the orientation stipulated by the statement of Green's theorem. 
+To calculate. 
+		
+		(Look at file Example-1-insert_function-1)
+
+we need to parametrize the two C¹ pieces of ∂D separately: 
+
+	
+		(Look at file Example-1-insert_function-2)
+
+(Note the orientations of C₁ and C₂.)
+Hence, 
+
+		(Look at file Example-1-insert_function-3)
+
+On the other hand, 
+
+		(Look at file Example-1-insert_function-4)
+
+The line integral and the double integral agree, just as Green's theorem says they must. 
+
+
