@@ -1,0 +1,10 @@
+Let F = yi - xj and consider the following two curves in R² from the origin to (1, 1): C₁, the line segment from (0, 0) to (1, 1), and C₂, the portion of the parabola y = x² (the curves are shown in Figure 6.31). 
+THese curves may be parametrized as 
+
+		(Look at file eXample-1_insert_function_1)
+
+Then we calculate 
+
+		(Look at file eXample-1_insert_function_1)
+
+and so F does not have path-independent line integrals

@@ -1,0 +1,10 @@
+Let F = (2xy + cos(2y))i + (x² - 2x sin(2y))j. 
+The vector field F is defined and of class C¹ on all of R² (a simply-connected region). 
+Moreover, 
+
+		(Look at file eXample_5-insert_function_1)
+
+We may conclude that F is conservative. 
+In addition, if C is the ellipse x²/4 + y² = 1 (a simple, closed curve), then, by Theorems 3.2 and 3.3, conclude, without any explicit calculation, that ∫"(sub(c)) F * ds = 0. 
+
+

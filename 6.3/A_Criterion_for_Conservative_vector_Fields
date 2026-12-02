@@ -1,0 +1,26 @@
+Theorem 3.3 tells us that a vector field F has path-independent line integrals precisely when it is a conservative (gradient) vector field and, moreover, that the line integral of F along any path is determined by the values of the potential function f at the endpoints of the path. 
+Two questions arise naturally: 
+
+	1) How can we determine wheter a given vector field F is conservative?
+
+	2) Assuming the F is conservative, is there a procedure for finding a scalar potential function f such that F = ∇f?
+
+We answer the first question by providing a simple and effective test that can be performed on F. 
+Should F pass this test (i.e., if F conservative), then we illustrate via examples how to produce a scalar potential for F, thereby answering the second question. 
+First, we need additional terminology, Look at file Definition_3.4
+
+If R is a region in the plane, then R is simply-connected just in case it is connected and every simple, closed curve C lying in R has the property that all the points enclosed by C also lie in R. 
+Loosely speaking, a simply-connected region (in either R² or R³) can have no "essential holes". 
+Illustrative examples are shown in Figure 6.35 and 6.36. 
+The notion of continuously shrinking a curve to a point can be made fully precise, although we shall not take the trouble to do so here. 
+Now we state our criterion for a vector field to be conservative. 
+
+Before proving Theorem 3.5, some remarks and examples are appropriate. 
+First, note that Theorem 3.5 provides a straightforward way to determine if a vector field F is conservative: Check that the domain of F is simply-connected, and then test if ∇ X F = 0. 
+If the curl vanishes, it follows that F has path-independent line integrals. 
+This "curl criterion" can be helpful in practice. 
+In the case where F = M(x, y)i + N(x, y)j is a two-dimensional vector field, the condition that the curl of F vanishes means 
+
+		(Look at file CCVS-1)
+
+Equation (1) is a simpler condition to use in this situation. 

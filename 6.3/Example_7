@@ -1,0 +1,32 @@
+Consider the vector field 
+
+		F = (2xy + cos(2y))i + (x² - 2xsin(2y))j 
+
+of Example 5. 
+We have already seen that F is conservative in Example 5. 
+o find a scalar potential for F, we seek a suitbale function f(x, y) such that 
+
+		(Look at file eXample-7_insert_function_1)
+
+The components of the gradient of f must agree with those of F; therefore, 
+
+		(Look at file eXample-7_insert_function_2)
+
+We may begin to recover f by integrating the first equation of (2) with respect to x. 
+Thus, 
+
+		(Look at file eXample-7_insert_function_3)
+
+where g(y) is an arbitrary function of y. 
+(The function g(y) plays the role of the arbitrary "constant of integration" in the indefinite integral of ∂f/∂x)
+Differentiating equation (3) with respect to y yields 
+
+		(Look at file eXample-7_insert_function-4)
+
+If we compare equation (4) with the second equation of (2), we see that g'(y) ≡ 0, and so g must be a constant function. 
+Therefore, our scalar potential must be of the form 
+
+		f(x, y) = x²y + xcos(2y) + c, 
+
+where C is an arbitrary constant. 
+You may, if you wish, double-check that ∇f = F

@@ -1,0 +1,8 @@
+Consider the vector field F = xi + yj of Example 2 again. 
+You can readily check that F = ∇f, where f(x, y) = 1/2(x² + y²). 
+By Theorem 3.3, line integrals of F will be path independent; this fact was illustrated, but not proved, in Example 2 when we calculated the vector line integral of F along two paths from (0, 0) to (1, 1). 
+By Thoerem 3.3, we see now that for any directed piecewise C¹ curve C from (0, 0) to (1, 1), we have 
+
+		∫(sub(c))F * ds = f(1, 1) - f(0, 0) = 1/2(1¹ + 1²) = 1/2(0² + 0²) = 1, 
+
+which agrees with our earlier computations. 

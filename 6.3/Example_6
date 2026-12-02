@@ -1,0 +1,22 @@
+Let 
+
+		(Look at file eXample_6-insert_function_1)
+
+F is of class C¹ on all of R³ except for the origin. 
+Note that R³ - {(0, 0, 0)} is simply-connected. 
+We leave it to you to check that ∇ X F = 0 for all (x, y, z) in the domain of F.
+Therefore, by Theorem 3.5, F is conservative. 
+Now suppose x:[0, 1] -> R³ is the path given by x(t) = (1 - t, sin(πt), t). 
+To evaluate ∫(sub(x)) F * ds directly, we must calculate
+
+		(Look at file eXample_6-insert_function_2)
+
+This last integral is tricky to evaluate. 
+However, since F is conservative, we may evaluate F by calculating ∫(sub(y)) F * ds, where y is any other path with the same endpoints as x. 
+A good choice is y(t) = (cos(t), 0, sin(t)), 0 =< t =< π/2, because the image of this path lies on the sphere x² + y² + z² = 1, a fact that will enable us to work with a simple integral. 
+(See Figure 6.37 for a graph of the two paths x and y)
+Since F is conservative (and hence has path-independent line integrals), 
+
+		(Look at file eXample_6-insert_function_3)
+
+

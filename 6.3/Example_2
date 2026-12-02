@@ -1,0 +1,15 @@
+Let F = xi + yj. 
+This vector field has path-independent line integrals - we will see why presently. 
+For the moment, however, we illustrate (not prove) this fact by considering the parabolic path x:[0, 1] -> R², x(t) = (t, t²), as well as the path y:[0, 2] -> R² made up of the two straight segments 
+
+	y₁:[0, 1] -> R², y₁(t) = (0, t)  and y₂:[1, 2] -> R², y₂(t) = (t - 1, 1)
+
+Both x and y are paths from (0, 0) to (1, 1) and are shown in Figure 6.32. 
+We have 
+
+		(Look at file eXample-2_insert_function_1)
+
+
+TO establish that F has path-independent line integrals, we would need to check that the value of the line integral of F along any choice of path between any two points is the same as any other - a prohibitive task. 
+
+The following result is a reformulation of the path-independence property of Theorem 3.2

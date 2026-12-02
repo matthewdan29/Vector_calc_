@@ -1,0 +1,14 @@
+We describe next a class of vector fields that satisfy the path-independence property, namely, gradinet fields. 
+Suppose that F is a continuous vector field such that F = ∇f, where f is some scalar-valued function of class C¹. 
+(Recall that we refer to f as a scalar potential of F.
+We also call F a conservative vector field as well as a gradient field). 
+Then, along any any path x from A = x(a) to B = x(b) whose image lies in the domain of F, we have
+
+		(Look at file GFLI_1)
+
+
+Therefore, when F is a gradient field, the line integral of F depends only on the value of the potential function at the endpoints of the path. 
+Hence, gradient fields have path-independent line integrals. 
+The converse holds as well.
+
+Note: A region R ⊆ R^n is connected if any two points in R can be joined by a path whose image lies in R.  
