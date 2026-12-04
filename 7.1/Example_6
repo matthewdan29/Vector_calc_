@@ -1,0 +1,16 @@
+We claim that the torus T of Example 5 is smooth. 
+Recall that T is given as the image of the map
+
+	X: [0, 2π] X [0, 2π] -> R³, 
+
+	X(s, t) = ((a + b cos(t)cos(s), (a + b cos(t)sin(s), b sin(t)))), 
+
+where a > b > 0.
+Then from formulas (2) and (3), we have 
+
+		(Look at file Example_6-insert_formula_1)
+
+Since a > b > 0, the factor b(a + b cos(t₀)) is never zero. 
+Furthermore, since the sine and cosine functions are never simultaneoulsy zero, at least one component of T(sub(s)) X T(sub(t)) is never zero. 
+Hence, the torus is a smoth paraetrized surface. 
+

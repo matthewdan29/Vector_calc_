@@ -1,0 +1,12 @@
+Let D = [0, 2π) X [0, π) and consider X: D -> R³ given by 
+
+		X(s, t) = (acos(s) sin(t), a sin(s) sin(t), a cos(t))
+
+The corresponding parametric equations are 
+
+		(Look at file Example-2-insert_function-1)
+
+The parametric equations imply that x² + y² + z² = a², meaning all the points of S = X(D) lie on a sphere of radius a centered at the origin. 
+The parametric equations are precisely the spherical - rectangular coordinate conversions (see 1.7) with the p-coordinate held constant at a and with s and t used instead of Θ and φ. 
+Hence, the image of X is indeed all the sphere. 
+(See Figure 7.3)

@@ -1,0 +1,15 @@
+Let D ⊆ R² be an open set, possibly together with some or all of its boundary points. 
+If f: D -> R is a contiuous scalar-valued function of two varibales, then it is not difficult to parametrize the graph of f: We let 
+
+		X: D -> R³   be   X(s, t) = (s, t, f(s, t)). 
+
+That is, the parametric equations
+
+		{ x = s 
+		{ y = t 		(s, t) ∈ D
+		{ z = f(s, t)
+
+describe the points of the graph of f.
+(See Figure 7.5)
+
+

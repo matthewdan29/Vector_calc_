@@ -1,0 +1,18 @@
+The surface of a cube is a piecewise smooth parametrized surface. 
+It is the union of its six faces, each one of which is a smooth parametrized surface, namely, a portion of a plane. 
+
+More explicitly, suppose that a cube's faces are portions of the planes x = 0, x = 1, y = 1, z = 0, and z = 1 as in Figure 7.12. 
+Then we may parametrize the cube's faces by X(sub(i)) :[0, 1] X [0, 1] -> R³, i = 1,...,6, where 
+
+		(Look at file Example_10_insert_formula-1)
+
+Each map X(sub(i)) is clearly of class C¹ and one-one. 
+In addition, the faces have well-defined nonzero normal vectors. 
+For example, for both X₁ and X₂, 
+
+		(Look at file Example_10_insert_formula-2)
+
+
+None of these vectors vanishes. 
+There is no consistent way to define normal vectors along the edges of the cube (where two faces meet). 
+That is why the cube is only piecewise smooth. 

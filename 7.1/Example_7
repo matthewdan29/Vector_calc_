@@ -1,0 +1,31 @@
+The equation z² = x² + y² defines a cone in R³. 
+(See Figure 7.11)
+If z is held constant (which corresponds to slicing the surface by a horizonal plane), then the expression x² + y² is constant. 
+Hence, the constant-z cross sections are circles of radius |z| or a single point in the case of the vertex. 
+This suggests that we can parametrize the cone by using one parameter variable for z and another for the angle around the z-axis. 
+Thus, we obtain the following equations: 
+
+		(Look at file Example_7-insert_formula_1)
+
+
+Therefore, 
+
+		(Look at file Example_7-insert_formula_2)
+
+Note that T(sub(s)) X T(sub(t)) = 0 when (and only when) s = 0. 
+The cone fails to be smooth just at its vertex (the single point of the underlying surface corresponding to s = 0). 
+
+Examples 6 and 7 suggest why the terminology "smooth" is used: Intuitively, a parametrized surface is smooth at a point if it has no sharp "cusps" or "corners" there. 
+This is true of the torus but not of the cone, which has a singularity at its vertex. 
+
+If a parametrized surface is smooth at a point X(s₀, t₀), then we define the tangent plane to S = X(D) at the point X(s₀, t₀) to be the plane that passes through X(s₀, t₀) and has 
+
+		(Look at file Example_7-insert_formula_3)
+
+as normal vector. 
+To write an equation for this plane, we denote (x, y, z) by the (variable) vector X. 
+Then the tangent plane equation is 
+
+		(Look at file Example_7-insert_formula_4)
+
+

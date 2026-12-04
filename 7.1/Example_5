@@ -1,0 +1,45 @@
+The points of the parametrized surface T defined by 
+
+		(Look at file Example_5-insert_formula_1)
+
+satisfy the equation 
+
+		(√(x² + y²) - a)² + z² = b²
+
+The s-coordinate curve at t = 0 is 
+
+		(Look at file Example_5-insert_formula_2)
+
+and is readily seen to be the circle of radius a + b, centered at the origin and lying in the xy-plane. 
+In general, you may check that the s-coordinate curve at t = t₀ is a circle of radius a + b cos(t₀) (which varies between a - b and a + b) in the horizontal plane z = b sin(t₀) (which varies between a - b and a + b) in the horizontal plane  z = b sin(t₀). 
+(See Figure 7.7)
+
+The t-coordinate curve at s = 0 is
+
+		(Look at file Example_5-insert_formula_3)
+
+The image is a circle of radius b centered at (a, 0, 0) in the xz-plane (i.e., the plane y = 0). 
+At s = s₀, the t-coordinate curve is 
+
+		(Look at file Example_5-insert_formula_4)
+
+Along this curve, we have y/x = tan(s₀), a constant. 
+The curve lies in the vertical plane (sin(s₀))x - (cos(s₀))y = 0. 
+Moreover, it is not hard to see that the distance from any point on this curve to the point P(a cos(s₀), a sin(s₀), 0) is b, and the image is a circle of radius b centered at P. 
+See Figure 7.8 for examples of t-coordinate curves. 
+
+The aforementioned surface T is called a torus, a doughnut-shaped surface shown in Figure 7.9. 
+It is generated both by the collecction of the s-coordinate curves and by the collection of the t-coordinate curves. 
+
+Suppose that X(s, t) = (x(s, t), y(s, t), z(s, t)), where (s, t) ∈ D, is a diofferentiable (or C¹) map, in which case we say that the parametrized surface S = X(D) is differentiable (or C¹) as well. 
+Then the coordinate curves X(s, t₀) and X(s₀, t) have well-defined tangent vectors at points (s₀, t₀) in D. 
+(See Figure 7.10)
+To find the tangent vector T(sub(s)) to the s-coordinate curve X(s, t₀) at (s₀, t₀), we differentiate the component functions of X with respect to s and evaluate at (s₀, t₀): 
+
+		(Look at file Example_5-insert_formula_5)
+
+Similarly, the tangent vector T(sub(t)) to the t-coordinate curve X(s₀, t) at (s₀, t₀) may be calculated by differentiating with respect to t: 
+
+		(Look at file Example_5-insert_formula_6)
+
+

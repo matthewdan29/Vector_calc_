@@ -1,0 +1,23 @@
+Find the surface area of the torus described in Example 5. 
+Recall that the torus is parametrized as 
+
+		(Look at file Example-12_insert_formla_1)
+
+Thus, 
+
+		(Look at file Example-12_insert_formula_2)
+
+and 
+
+		(Look at file Example-12_insert_formula_3)
+
+By formula (8), we have 
+Surface area 
+
+		(Look at file Example-12_insert_formula_4)
+
+Using the trigometrix identity cos²(Θ) + sin²(Θ) = 1 twice, we simplify the intergal to 
+
+		(Look at file Example-12_insert_formula_5)
+
+

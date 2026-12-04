@@ -1,0 +1,6 @@
+Consider the parametrized surface X:R² -> R³ described by 
+
+		X(s, t) = s(i - j) + t(i + 2k) + 3j
+
+The imgae of X, shown in Figure 7.2 is the plane through the point (0, 3, 0), determined by the vectors a = i - j and b = i + 2k. 
+(See Proposition 5.1)

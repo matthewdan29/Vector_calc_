@@ -1,0 +1,15 @@
+Let S be a surface parametrized by X: D -> R³. 
+If we fix t = t₀ and let onlys vary, we obtain a continuous map 
+
+		(Look at file CCNV-1)
+
+whose image is a curve lying in S. 
+We call this curve the s-coordinate curve at t = t₀. 
+Similarly, we may fix s = s₀ and obtain a map
+
+		(Look at file CCNV-2)
+
+whose image is the t-coordinate curve at s = s₀. 
+Figure 7.6 suggests the appearance of the coordinate curves 
+
+

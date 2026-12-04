@@ -1,0 +1,16 @@
+Suppose that a smooth surface is described as the graph of a C¹ function f(x, y), that is, by the equation z = f(x, y), where (x, y) varies through a plane region D. 
+Then the strandard parametrization X(s, t) = (s, t, f(s, t)) implies 
+
+		(Look at file Example-13_insert_formula_1)
+
+(See Example 9 )
+Formula (6) yields 
+
+		(Look at file Example-13_insert_formula_2)
+
+Since x = s, y = t in this parametrization of the graph, we conclude that
+
+		(Look at file Example-13_insert_formula_3)
+
+It is not at all clear that either formula (6) or formula (8) depends only on the underlying surface S = X(D) and not on the particular parametrization X. 
+These formulas are independent of the parametrization, next is general surface integrals

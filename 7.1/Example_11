@@ -1,0 +1,47 @@
+We use formula (6) to calculate the surface area of a sphere of radius a. 
+Recall from Example 2 that the map 
+
+	X(s, t) = (a cos(s) sin(t), a sin(s), sin(t), a cos(t)),  0 =< s < 2π, 0 =< t =< π
+
+parametrize the sphere in a one-one fashion. 
+Then 
+
+		(Look at file Example-11_insert_formula_1)
+
+
+Therefore, formula (6) becomes 
+
+		(look at file Example-11_insert_formula_2)
+
+This result checks with the well-known formula for the surface area of a sphere. 
+Note, however, that if we let =< 0 s =< 4π, 0 =< t =< π, then the image of X is the same sphere, but formula (6) would yield 
+
+		(Look at file Example-11_insert_formula_3)
+
+
+This "overcount" is why we must assume that the map X is (nearly) one-one. 
+(Note: The aformentioned parametrization fails to be smooth at t = 0 and at t = π, but this is along ∂D and so does not affect the surface area integral.)
+If we write the component functions of X as 
+
+		X(s, t) = (x(s, t), y(s, t), z(s, t)), 
+
+we find that 
+
+		(Look at file Example-11_insert_formula_4)
+
+Using the notation of the Jacobian, we obtain
+
+		(Look at file Example-11_insert_formula_5)
+
+This alternative formula for the normal vector to smooth parametrized surface will prove useful to us on occasion. 
+For the moment, we take its magnitude: 
+
+		(Look at file Example-11_insert_formula_6)
+
+Hence, formula (6) may also be written as 
+
+		(Look at file Example-11_insert_formula_7)
+
+
+
+

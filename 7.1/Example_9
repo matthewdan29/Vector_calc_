@@ -1,0 +1,21 @@
+If f(x, y) is of class C¹ in a neighborhood of a point (x₀, y₀) in its domain D, then the graph of f is a smooth parametrized surface at (x₀, y₀, f(x₀, y₀)). 
+Recall from Example 4 that the graph of f is parametrized by 
+
+X: D -> R³, X(s, t) = (s, t, f(s, t)). 
+Then 
+
+		(Look at file Example_9-insert_formula_1)
+
+Note that N is nonzero at any point (s, t, f(s, t)) = (x, y, f(x, y)). 
+Next, consider the surface defined as the level set 
+
+		S = {(x, y, z) | F(x, y, z) = c, c constant}
+
+If F is of class C¹ in a neighborhood of a point (x₀, y₀, z₀) ∈ S and ∇F(x₀, y₀, z₀) != 0, then the implicit function theorem (Theorem 6.5 of 2.6) implies that, in principle at least, the defining equation F(x, y, z) = c of S always can be solved locally for (at least) one of the variables x, y, or z in terms of the other two. 
+In other words, under the given assumptions on F, the level set S is locally the graph of a C¹ function of two variables. 
+It is important to remember that the idea of "solving locally" does not mean that all points of S can be described as the graph of a single function (as we already know quie well in the case of the sphere x² + y² + z² = 1, for example), but rather that, near points (x₀, y₀, z₀) ∈ S where ∇F(x₀, y₀, z₀) != 0, a portion of S may be described as a graph. 
+Hence, graphs of C¹ functions of two variables and level sets of C¹ functions of three variables, under certain smoothness hypotheses, are locally equivalent descriptions for surfaces. 
+Moreover, since the graph of a C¹ function is a smooth parametrized surface, we may shift relatively freely among our three descriptions for surfaces. 
+
+Smooth parametrized surfaces are primary importance because of the ease with wich we may adapt techniques of calculus (pariticularly integral calculus) to them. 
+But we are also intersted in piecewise smooth parametrized surfaces.  

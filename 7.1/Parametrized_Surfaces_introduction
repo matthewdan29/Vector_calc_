@@ -1,0 +1,25 @@
+Surfaces in R³ may be presented analytically in different ways. 
+Here are two familiar descriptions: 
+
+	1) as a graph of a function of two variables, that is, as points (x, y, z) in R³ satisfying z = f(x, y) (e.g., z = x² + 4y²);
+	
+	2) as a level set of a function of three variables, that is, as points (x, y, z) such that F(x, y, z) = c for some suitable function F and constant c (e.g., x²y - z²y⁵ + x = 1). 
+
+Both of these descriptions are problematical. 
+As noted in 2.1, many common surfaces cannot be described as graphs of functions of two variables. 
+Recall, for example, that the full sphere x² + y² + z² = 1 is not the graph of a function of two variables. 
+Therefore, description 1 is not sufficiently general.
+There are also problems with description 2. 
+Not all equations of the form F(x, y, z) = c have solutions that fill out surfaces. 
+Indeed, although the level set of F(x, y, z) = x² + y² + z² at height 1 is a sphere, at height 0 it is a single point, and at height -1 completely empty. 
+In addition, it is somewhat tricky to describe surfaces (i.e., two-dimensional objects) in R^n by using level sets when n is larger then 3.
+Another approach is desirable for presenting surfaces analytically, in order to avoid the problems just mentioned, to emphasize clearly the two-dimensional nature of a surface and to facilitate subsequent calculations. 
+With this discussion in mind, we state the following Definition 1.1. 
+The restrictions on the region D and the map X of Definition 1.1 are meant to ensure that D is a two-dimensional subset of R² with a two-dimensional image. 
+If we write the component functions of X, the, for (s, t) ∈ D, 
+
+		X(s, t) = (x(s, t), y(s, t), z(s, t)), 
+
+and the underlying surface S can be described by the parametric equations 
+
+		(Look at file intro_1)

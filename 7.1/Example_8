@@ -1,0 +1,17 @@
+Consider once again the parametrized cone of Example 7 as 
+
+		X(s, t) = (s cos(t), s sin(t), s)
+
+From the calculations in Example 7, the cone is smooth at the point (0, 1, 1) = X(1, π/2), and so the tangent plane exists at the point. 
+We have 
+
+		(Look at Example_8-insert_formula_1)
+
+Hence, equation (5) can be applied to verify that an equation for the tangent plane is 
+
+		0(x - 0) - 1(y - 1) + 1(z - 1) = 0
+
+or, more simply, 
+
+			z = y
+

@@ -1,0 +1,6 @@
+The points of the surface parametrized by 
+
+		(Look at eXample-3-insert_function_1)
+
+satisfy the equation x² + y² = a² and so can be seen to form an infinite cylinder of radius a. 
+Figure 7.4 shows hwo the function X(s, t) = (a cos(s), a sin(s), t) maps the infinite strp D = {(s, t) | 0 =< s =< 2π} onto the cylinder by "gluing" the line s = 0 to s = 2π
