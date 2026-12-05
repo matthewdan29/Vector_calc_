@@ -1,0 +1,3 @@
+In this section, we will learn hot to integrate both scalar-valued functions and vector fields along surfaces in R³. 
+We proceed in a manner that is largely analogous to our explorations of line integrals in 6.1: 
+We begin by defining suitable integrals over parametrized surfaces and then establish that the particular choice of parametrization doesn't much matter - that, really, only the underlying surface is important, and possibly the orientation. 

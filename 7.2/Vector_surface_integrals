@@ -1,0 +1,4 @@
+Now we develop a means to integrate vector fields along surfaces, beginning with Definition 2.2(Look at the file in this folder)
+
+As with line integrals, you are coutioned to be careful about notation for surfae integrals. 
+In the vector surface integral ∫∫(sub(x))F * dS, the differential term should be considered to be a vector quantity, whereas in the scalar surface integral ∫∫(sub(x))f dS, the differential term is a scalar quantity (namely, the differential of surface area)
