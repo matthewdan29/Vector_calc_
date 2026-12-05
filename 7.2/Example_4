@@ -1,0 +1,15 @@
+Let F = xi + yj + (z - 2y)k. 
+We evaluate ∫∫(sub(x))F * dS, where X is the helicoid 
+
+		X(s, t) = (s cos(t), s sin(t), t),  0 =< s =< 1,  0 =< t =< 2π 
+
+The helicoid is shown in Figure 7.18
+
+		(Look at file Example_4_insert_function_1)
+
+
+Using Definition 2.2, we obtain
+
+		(Look at file Example_4_insert_function_2)
+
+

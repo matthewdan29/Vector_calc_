@@ -1,0 +1,47 @@
+As is the case for vector and scalar line integrals, there is a connection between vector and scalar surface integrals. 
+Suppose X: D -> R³ is smooth parametrized surface and F is continuous on S = X(D). 
+Let M(s, t) = T(sub(s)) X T(sub(t)) be the usual normal vector and let 
+
+			(Look at file Interp_formula_1)
+
+Using Definition 2.2, we have that the vector surface integral is 
+
+			(Look at file Interp_formula_2)
+
+
+Since n is a unit vector, the quantity F * n is precisely the component of F in the direction of n. 
+In other words, formula (6) says that the vector surface integral of F along X is the scalar surface integral of the component of F normal to S = X(D). 
+It is the surface integral analogue of formula (3) of 6.1, which states that the vector line integral of F along a path x is the scalar line integral of the component of F tangent to the image curve. 
+To summarize, we have the following results in file
+
+
+			(Look at file Interp_formula_3)
+
+As noted in 6.1, when x is a closed path, the quantity ∫(sub(x))(F * T)ds in equation (7) is called the circulation of F along x. 
+It measures the tangential flow of F along the path. 
+On the other hand, the quantity ∫∫(sub(x))(F * n)dS in equation (8) is known as the flux of F across S = X(D). 
+If we think of F as the velocity vector field of a three-dimensional fluid, then the flux may be thought of as representing the rate of fluid transported across S per unit time, as we new see. 
+(You may wish to compare the following discussion with the one in 6.2 concerning the two-dimensional flux across a curve.)
+
+To avoid notational confusion, we use u and v to denote the parameter variables for X and t as the variable representing time. 
+Consider a small piece of S, having are ΔS, and the amount of fluid transported across it during a brief time interval Δt. 
+This amount is the volume determined by F during Δt. 
+Figure 7.19 suggests that if both ΔS and Δt are sufficiently small, then this volume can be approximated by the volue of an appropriate parallelepiped. 
+Therefore, 
+
+		(Look at file Interp_formula_4)
+
+
+since the height of the parallelepiped is the normal component of FΔt. 
+We obtain the average rate of transport across the surface piece during the time interval Δt by dividing (9) by Δt: 
+
+		(Look at file Interp_formula_5)
+
+Now, break up the entire surface S = X(D) into many such small pieces and sumthe corresponding contributions to the rate of transport in the form given in (10). 
+If we let all the pieces shrink, then, in the limit as all ΔS -> 0, we have that the total average rate ΔM/Δt of fluid transported during Δt is approximately
+
+		(Look at file Interp_formula_6)
+
+Finally, let Δt -> 0 and define the (instantanceous) rate of fluid transport to be 
+
+		(Look at file Interp_formula_7)

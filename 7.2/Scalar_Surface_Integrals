@@ -1,0 +1,48 @@
+Suppose S is a bounded surface in R³ and f(x, y, z) is a continuous, scalar-valued function whose domain includes S. 
+THen we want the surface integral ∫∫(sub(s))f dS to be a limit of some kind of Riemann sum. 
+So suppose S is paritioned into finitely many small pieces and that the area of the kth piece is ΔA(sub(k)). 
+Let C(sub(k)) denote an arbitrary "test point" in the kth piece. 
+(See Figure 7.14)
+Then the surfae integral of f over S should be 
+
+		(Look at file SSI_insert_function_1)
+
+
+provided, of course, that this limit exists. 
+Now, we add some formalism to provide a prorper defintion. 
+Suppose that S is a smooth parametrized surface; that is, suppose that S is the image of the C¹ map X: D -> R³, where D is a connected, bounded region in R². 
+Let f be a continuous function defined on S = X(D). 
+As seen in 7.1, the small rectangle in D, having dimensions Δs and Δt with lower conrner at the point (s₀, t₀), is mapped by X to a piece of surface that is appriximately a parallelogram of area 
+
+		(Look at file SSI_insert_function_2)
+
+(See Figure 7.13) Suppose D is the rectangle [a, b] X [c, d] and that we partition D by 
+
+		(Look at file SSI_insert_function_3)
+
+(Thus, X(s*(sub(i)), t*(sub(j))) is arbitrary point in the image of the subrectangle [s(sub(i - 1)), s(sub(i))] X [t(sub(j - 1)), t(sub(j))] and, hence, a "test point" in the corresponding small surface piece)
+But then the limit in formula (2) is 
+
+		(Look at file SSI_insert_function_4)
+
+When D is a more arbitrary region than a rectangle, it makes sense to use Definition 2.1 for the surface integral of a function over a parametrized surface.
+Although we need not assume that the map X is one-one on D in order to work with the integral in Definition 2.1, in practice we usually find it useful to take X to be one-one, except perhaps along ∂D. 
+If this is the case, and if f is identically 1 on all of X(D), then 
+
+		(Look at file SSI_insert_function_5)
+
+as stated by formula (6) in 7.1. 
+The scalar surface integral in Definition 2.1 is thus a generalization of the integral we use to calculate surface area. 
+We can think of ∫∫(sub(x))f dS as the limit of a "weighted sum" of surface area pieces, the weightings given by f. 
+If f represents mass or electircal chare density, then ∫∫(sub(x))f dS yields the total mass or total charge on X(D) (assuming X is one-one, except perhaps along ∂D). 
+
+For computational purposes, recall that if we write the components of X as 
+
+		(Look at file SSI_insert_function_6)
+
+We obtain
+
+		(Look at file SSI_insert_function_7)
+
+
+

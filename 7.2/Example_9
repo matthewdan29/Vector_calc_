@@ -1,0 +1,55 @@
+Let F = xi + yj + zk be a radial vector field, and suppose S is the sphere of raidus a with equation x² + y² + z² = a². 
+Orient S by outward pointing unit normal vectors as shown in Figure 7.27. 
+We calculate the flux of F across S in two ways: (1) by means of a parametrization of S and (2) via geometric consigerations, that is, without resorting to an explicit parametrization of the sphere. 
+
+For approach (1), use the usual parametrization X of the sphere: 
+
+		(Look at file Example_9_insert_function_1)
+
+
+The standard normal vector for this parametrization is 
+
+		N(s, t) = -a² sin(t) (cos(s) sin(t)i + sin(s) sin(t)j + cos(t)k)
+
+(This normal vector is calculated in Example 11 of 7.1)
+If we normalize N, we find that 
+
+		(Look at file Example_9_insert_function_2)
+
+
+Thus, n is inward-pointing at every point on the sphere. 
+Therefore, we must make a sign change when we evaluate the vector surface integral, if we use the parametization just give. 
+Hence, we have 
+
+		(Look at file Example_9_insert_function_3)
+
+
+Now, reconsider this calculation along the lines of approach (2). 
+Since S is defined as a level set of the function f(x, y, z) = x² + y² + z², normal vectors can be obtained from the gradient: 
+
+		∇(x² + y² + z²) = 2xi + 2yj + 2zk 
+
+If we normalize the gradient, then we have unit normal vectors.
+Thus, 
+
+		(Look at file Example_9_insert_function_4)
+
+
+because x² + y² + z² = a² at points on S. 
+(Note that n is always outward pinting)
+Therefore, 
+
+		(Look at file Example_9_insert_function_5)
+
+
+
+All of the preceding remarks concerning scalar and vector surface integrals can be adapted to define integrals over piecewise smooth, connected surfaces. 
+Simply add the contribuations of the surface integrals over the various smooth pieces. 
+The only issue is that the orientation, but assuming that each of the smooth pieces is orientable, then it is possible to provide an orientation to the surface as a whole. 
+Here's how: Suppose S₁ and S₂ are two smooth surface pieces that meet along a common edge curve C. 
+Let n₁ and n₂ be the respective unit normal vectors that give the orientations of S₁ and S₂. 
+Then n₁ and n₂ each give rise to an orientation of C via a right-hand rule. 
+(To see this, for j = 1, 2, point the thumb of your right hand along n(sub(j)); the direction of your fingers will indicate the orientation of C)
+If C receives opposite orientations from n₁ and n₂, then S₁ and S₂ are oriented consistently; if C receives the same orientation, then S₁ and S₂ are oriented consistently; if C recieves the same orientation, then S₁ and S₂ are oriented inconsistenly. 
+See Figure 7.28
+

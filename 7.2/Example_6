@@ -1,0 +1,13 @@
+the helicoid parametrized by 
+
+		(Look at file Example_6_insert_function_1)
+
+The first description corresponds to a map X: [0, 1] X [0, 2π] -> R³ and the second to a map Y:[0, 2] X [0, π] -> R³. 
+It is not difficult to see that if we make the change of variables by letting 
+
+		(Look at file Example_6_insert_function_2)
+
+Equivalently, we can define a function H:[0, 2] X [, π] with H(s, t) = (s/2, 2t). 
+Then H is one-one onto and Y = X • H. 
+Therefore, Y is a reparametrization of X. 
+

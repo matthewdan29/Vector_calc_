@@ -1,0 +1,6 @@
+Suppose X: D₁ -> R³ is a smooth parametrized surface and Y: D₂ -> R³ is a smooth reparametrization of X via H: D₂ -> D₁, where we denote H(s, t) by (u, v). 
+Then the standard normal vectors N(sub(x)) and N(sub(y)) are related by the equation 
+
+		(Lemma_function_1)
+
+

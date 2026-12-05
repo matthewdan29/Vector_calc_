@@ -1,0 +1,7 @@
+Let f(x, y) be a scalar-valued function of class C¹ on a bounded domain D ⊆ R². 
+Suppose S is the surface described as the graph of z = f(x, y); that is, S = X(D), where X(x, y) = (x, y, f(x, y)). 
+Then 
+
+		(Look at file Example_5_insert_function_1)
+
+Formula (5) will prove to be quite useful 

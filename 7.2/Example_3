@@ -1,0 +1,32 @@
+Suppose S is the graph of the portion of the paraboloid z = 4 - x² - y², where (x, y) varies throughout the desk 
+
+		D = {(x, y) ∈ R² | x² + y² =< 4}
+
+(See Figure 7.16)
+Formula (4) makes it straightforward, althogh rather involved, to calculate
+
+		(Look at file Example_3_insert_function_1)
+
+
+To integrate, we switch to polar coordinates; that is, we let x = r cos(Θ) and y = r sin(Θ), where  =< r =< 2, 0 =< Θ =< 2π. 
+the desired integral becomes 
+
+		(Look at file Example_3_insert_function_2)
+
+
+by Fubini's theorem. 
+Now let 2r = tan(u); that is, let r = 1/2 tan(u) so that dr = 1/2 sec²(u) du. 
+The previous integral transforms into 
+
+		(Look at file Example_3_insert_function_3)
+
+Now, let w = sec(u) so dw = sec(u) tan(u)du. 
+Hence, when u = 0, w = 1 and when u = tan^(-1)(4), w = √(17). 
+(See Figure 7.17)
+Thus, the u-integral becomes 
+
+		(Look at file Example_3_insert_function_4)
+
+
+Alternatively, we could calculate the integral ∫^(2)(sub(0))r³ √(4r³ + 1)dr using integration by parts with u = r³ (so du = 2r dr) and dv = r√(4r² + 1)dr (so v = 1/12 (4r² + 1)^(3/2))
+

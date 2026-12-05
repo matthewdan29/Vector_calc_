@@ -1,0 +1,10 @@
+We evaluate ∫∫(sub(x))z³ dS, where X: [0, 2π] X [0, π] -> R³ is parametrized sphere of radius a: 
+
+		X(s, t) = (a cos(s), sin(t), a sin(t), a cos(t))
+
+Using Definition 2.1 or its reformulation in formula (3), we find that 
+
+		(Look at file Example_1_insert_function_1)
+
+To define and evaluate scalar surface integrals over piecewise smooth parametrized surfaces, simply calculate the surface integral over each smooth piece and add the results. 
+

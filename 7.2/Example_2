@@ -1,0 +1,25 @@
+Let S be the closed cylinder of radius 3 with axis along the z-axis, top face at z = 15, and bottom face at z = 0, as shown in Figure 7.15. 
+Then  S is a piecewise smooth surface; it is the union of the three smooth parametrized surfaces S₁, S₂, and S₃ described next. 
+We calculate ∫∫(sub(s))z dS.
+The three smooth pieces may be parametrized as follows: 
+
+		(Look at file Example_2_insert_function_1)
+
+
+Using Definition 2.1, we have 
+
+		(Look at file Example_2_insert_function_2)
+
+Now, ∫∫(sub(s₂))z dS = 0, since z vanishes along the bottom of S. 
+For S₃, we have 
+
+		(Look at file Example_2_insert_function_3)
+
+If a surface S is given by the graph of z = g(x, y), where g is of class C¹ on some region D in R², then S is parametrized by X(x, y) = (x, y, g(x, y)) with (x, y) ∈ D. 
+(See Example 4 of 7.1)
+Then, from Example 13 in 7.1
+
+		(Look at file Example_2_insert_function_4)'
+
+
+

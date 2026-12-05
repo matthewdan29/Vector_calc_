@@ -1,0 +1,31 @@
+We evaluate ∫∫(sub(s))(x³i + y³j) * dS, where S is the closed cylinder bounded laterally by x² + y² = 4, and on bottom and top by the planes z = 0 and z = 5, oriented by outward normal vectors. 
+Evidently, S is the union of three smooth oriented pieces: (1) the bottom surface S₁, which is a portion of the plane x = 0, oriented by n₁ = -k; (2) the top surface S₂, which is a protion of the plane z = 5, oriented by n₂ = k; and (3) the lateral cylindrical surface S₃ given by the equation x² + y² = 4 and oriented by normalizing the gradient of x² + y² along S₃, namely, 
+
+		(Look at file Example_10_insert_function_1)
+
+See Figure 7.29 for a depiction of S. 
+Now we calculate 
+
+		(Look at file Example_10_insert_function_2)
+
+
+To finish the evaluation, we may parametrize S₃ by 
+
+		(Look at file Example_10_insert_function_3)
+
+Then 
+
+		(Look at file Example_10_insert_function_4)
+
+from the half-angle substitution. 
+Thus, 
+
+		(Look at file Example_10_insert_function_5)
+
+By once again using the half-angle substitution, we get 
+
+		(Look at file Example_10_insert_function_6)
+
+
+
+

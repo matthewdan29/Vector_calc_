@@ -1,0 +1,46 @@
+Suppose X is a smooth parametrized surface. 
+Let Y(s, t) = X(u, v), where u = t, v = s. 
+That is, Y = X • H, where H(s, t) = (t, s). 
+then Y is a (smooth) reparametrization that appears to accomplish little. 
+However, if we let N(sub(y)) denote the usual normal vector T(sub(s)) X T(sub(t)) = ∂Y/∂s X ∂Y/∂t, then we have 
+
+		(Look at file Example_7_insert_function_1)
+
+The parametrized surface Y is the same as X, except that the standard normal vector arising from Y points in the opposite direction to the one arising from X. 
+The calculation in Example 7 generalizes thus: Suppose X is a smooth parametrized surface and Y is a smooth reparametrization of X via H, meaning that 
+
+		Y(s, t) = X(u, v) = X(H(s, t)). 
+
+Since H is assumed to be a class C¹, we can show from the chain rule that the standard normal vectors are related by the equation
+
+		(Look at file Example_7_insert_function_2)
+
+Formula (11) shows that N(sub(y)) is a scalar multiple of N(sub(x)). 
+In addition, since H is invertible and both H and H^(-1) are of class C¹, it follows that the Jacobian of H is either always positive or always negative. 
+(To see this, note that both H • H(-1) and H^(-1) • H are the identity function. 
+Hence, the chain rule may be applied to show that the derivative matrix DH(s, t) is invertible for each (s, t); therefore, its determinant,which is the Jacobian of H, must be nonzero. 
+Since the determinant is a continuous function of the entries of H, it thus cannot change sign.)
+Hence, the standard normal N(sub(y)) either always points in the same direction as N(sub(x)) or else always points in the opposite direction (Figure 7.20). 
+Under these assumptions, we say that both H and Y are orientation-presevering if Jacobian ∂(u, v)/∂(s, t) is positive, orientation-reversing if ∂(u, v)/∂(s, t) is negative. 
+
+We define the scalar surface integral of f on S by 
+
+		(Look at file Example_7_insert_function_3)
+
+It is a fact (which we shall not prove) that any two smooth parametrization of S must be reparametrizations of each other, so Thoerem 2.4 tells us that any particular choice of parametrization we might make does not matter. 
+We need to assume that X is (nearly) one-one to ensure that the integral is taken only once over the underlying surface S = X(D). 
+It is also a straightforward matter to extend these comments to give a definition of a scalar surface integral of a function over a piecewise smooth surface. 
+
+Because of Thoerem 2.5, it is more subtle and involved matter to define a vector surface integral over a smooth surface than to define a scalar surface integral. 
+Given a smooth, connected surface, we need to choose an orientation for it. 
+This is akin to orienting a curve but, perhaps surprisingly, is not always possible, even for a wll-behaved, smooth parametrized surface.
+
+It is a fact (clearly suggested by Figure 7.21) that a smooth, connected, orientable surface S has exactly two orientations. 
+If S happens to be the image X(D) of a smooth parametrized surface X: D -> R³, then the normal vectors 
+
+		(Look at file Example_7_insert_function_4)
+
+can be used to give unit vector normal vectors n₁ = N₁/||N₁|| and n₂ = N₂/||N₂|| that point in opposite directions. 
+It is tempting to think that n₁ and n₂ always provide two orientations for S. 
+However, even though both n₁ and n₂ may vary continuously with respect to the parmeters s and t, it is not clear that they must vary continuously and consistently with respect to the points on the underlying surface. 
+Example 8 is a famous instance of a nonorientable surface. 
