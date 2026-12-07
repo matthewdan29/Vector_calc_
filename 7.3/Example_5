@@ -1,0 +1,27 @@
+Consider the vector field
+
+		(Look at file Example-5_insert_function_1)
+
+
+(This is an example of an inverse square vector field.)
+The flux across the sphere x² + y² + z² = a² oriented by outward unit normal n is given by ∫∫(sub(s))F * dS = ∫∫(sub(s))F * n dS. 
+The unit normal to S may be computed as 
+
+		(Look at file Example-5_insert_function_2)
+
+
+since x² + y² + z² = a² on the surface of the sphere. 
+In a similar way, we may write F(x, y, z) as (xi + yj + zk)/a³ whenever (x, y, z) is a point on the sphere.
+Hence, 
+
+		(Look at file Example-5_insert_function_3)
+
+Now we note that the parital derivative of the first component of F with respect to x is 
+
+		(Look at file Example-5_insert_function_4)
+
+Thus, ∇ * F = 0, and so any triple integral of ∇ * F must be zero. 
+This would seem to be at odds with Gauss's theorem. 
+There is no contradition, however. 
+Note that the vectro field F is not defined at the origin. 
+Therefore, the hypotheses that F be defined throughout the solid region enclosed by S is not satisfied and, hence, Gauss's theorem does not apply in this situation. 

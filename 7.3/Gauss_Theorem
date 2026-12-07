@@ -1,0 +1,5 @@
+Also known as the divergence theorem, Guass's theorem relates the vector surface integral over a closed surfae to a triple integral over the solid region enclosed by the surface. 
+Like Stokes's theroem, Guass's theorem can assist with computational issues, although the significance of the result extends well beyond matter of calculation. 
+By a closed surface, we mean one without any boundary curves, like a sphere or a cube. 
+The symbol ∫∫ is used to indicate a surface interal taken over a closed surface or surfaces. 
+Gauss's thoerem says that the "total divergence" of a vector field in a bounded region in space is equal to the flux of the vector field away from the region (i.e., the flux across the boundary surface(s)). 

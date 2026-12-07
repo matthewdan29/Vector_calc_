@@ -1,0 +1,39 @@
+Consider the surface S defined by the equation z = e^(-(x² + y²)) for x => 1/e (i.e.,  S is the graph of f(x, y) = e^(-(x² + y²)) defined over D = {(x, y) | x² + y² =< 1}). 
+Let
+
+		(Look at file Example-2_insert_function_1)
+
+Then, no matter which way we orient S, we can see that ∫∫(sub(s))∇ X F * dS looks impossible to calculate. 
+Indeed, suppose we tak the upward-pointing normal vectro
+
+		(Look at file Example-2_insert_function_2)
+
+
+(you may wish to check this), using formula (5) of 7.2, we find that 
+
+		(Look at file eXample-2_insert_function_3)
+
+We will not attempt to proceed any futher with this calculation. 
+It is tempting to use Stoke's theorem at this point, since the boundary of S is the circle x² + y² = 1, z = 1/e. 
+(See Figure 7.32)
+If we parametrize this circle by 
+
+		(Look at file Example-2_insert_function_4)
+
+
+Again, we have diffculties. 
+However, the power of Stoke's theorem is that if S' is any orientable piecewise smooth surface whose boundary ∂S' is the same as ∂S then, subject to orienting S' appropriately, 
+
+		(Look at file Example-2_insert_function_5)
+
+Hence, we may evaluate ∫∫(sub(s))∇ X F * dS by using a different surface! 
+(See Figure 7.33)
+To use this fact to our advantage, note that ∇ X F has a particularly simple k-component.
+Thus, we let S' be the unit disk at z = 1/e: 
+
+		S' = {(x, y, z) | x² + y² =< 1, z 1/e}
+
+Consequently, if we orient S; by the unit normal vector n = +k, we have 
+
+		(Look at file Example-2_insert_function_6)
+

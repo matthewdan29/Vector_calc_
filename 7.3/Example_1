@@ -1,0 +1,33 @@
+Let S be the paraboloid z = 9 - x² - y² defined over the disk in the xy-plane of radius 3 (i.e., S is defined for z => 0 only). 
+Then ∂S consists of the circle 
+
+		X = {(x, y, z) | x² + y² = 9, z = 0}
+
+Orient S with the upward-pointing unit normal vector n. 
+(See Figure 7.31.)
+We verify Stokes's theorem for the vector field
+
+		(Look at file Example-1_insert_function_1)
+
+An upward-pointing normal vector N is given by
+
+		N = 2xi + 2yj + k 
+
+(This vector may, of course, be normalized to give an "orientation normal" n.)
+Therefore, using formula (5) of 7.2 we have, where D = {(x, y) | x² + y² =< 9}, 
+
+		(Look at file Example-1_insert_function_2)
+
+
+By the symmetry of D and the fact that -6x and 2y are odd functions, we have that the first two double integrals are zero. 
+The last double integral gives twice the area of D. 
+Thus, 
+
+		(Look at file Example-1_insert_function_3)
+
+(This parametrization yields the orientation desired for ∂S.)
+Then 
+
+		(Look at file Example-1_insert_function_4)
+
+which checks. 

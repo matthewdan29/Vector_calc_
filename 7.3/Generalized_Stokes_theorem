@@ -1,0 +1,3 @@
+In vector calculus and differential geometry the generalized Stokes theorem is a statment about the integrartion of differential forms on manifolds, which both simplifies and generalizes several theorem from vector calculus. 
+In particular, the fundamental theorem of calculs is the special case where the manifold is a line segment, Green's theorem and Stokes' theorem are the case of a surface in R² or R³, and the divergence theorem is the case of a volume in R³. 
+Hence, the theorem is sometimes referred to as the fundamental theorem of multivariate calculus

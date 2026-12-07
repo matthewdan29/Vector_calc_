@@ -1,0 +1,8 @@
+Stokes's theorem equates the surface integral of the curl of a C¹ vector field over a piecewise smooth, orientable surface with the line integral of the vector field along the boundary curve(s) of the surface. 
+Since both vector line and surface integrals are examples of oriented integrals (i.e., they depend on the particular orientations chosen), we must comment on the way in which orientations need to be taken. 
+Some examples of oriented surfaces with consistently oriented boundaries are shown in Figure 7.30. 
+If the orientation of S is reversed, then the orientation of ∂S must also be reversed if it is to remain consistent with the new orientation of S. 
+Now we state a rather general version of Stokes's theorem in file Theorem_3.2. 
+
+Theorem 3.2 says that the total (net) "infiniteseimal rotation" or swirling, of a vector field F over a surface S is equal to the circulation of F along just the boundary of S. 
+

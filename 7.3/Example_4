@@ -1,0 +1,30 @@
+Let 
+
+		(Look at Example-4_insert_function_1)
+
+and let S be the graph of 
+
+		(Look at Example-4_insert_function_2)
+
+oriented by the upward-pointing unit normal vector. 
+It is not difficult to see that ∫∫(sub(s))F * dS is impossible to evaluate directly. 
+However, we will see how Gauss's theorem provides us with elegant indirct means. 
+
+Consider the piecewise smooth, closed surface created by taking the union of S and S', where S' is the portion of the plane z = 0 enclosed by ∂S (i.e., the dis x² + y² =< 1, z = 0). 
+Orient S' by the downward-pointing unit normal z = -k as shown in Figure 7.36. 
+Not that S ∪ S' forms the boundary of a solid region D and, furthermore, that the orientations chosen enable us to apply Gauss's theorem. 
+Doing so, we have 
+
+		(Look at file Example-4_insert_function_3)
+
+Now, it is simple matter to check that ∇ * F = 0 for all (x, y, z). 
+Therefore, the triple integral is zero, and we find that 
+
+		(Look at file Example-4_insert_function_4)
+
+In other words, because F is divergenceless, Gauss's theorem allows us to replace the original surface integral by one that is considerably easier to evaluate. 
+Indeed, we have 
+
+		(Look at file Example-4_insert_function_5)
+
+

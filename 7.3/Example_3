@@ -1,0 +1,25 @@
+Let F be the radial vector field xi + yj + zk and let D be the solid cylinder of radius a and height b, located so that axis of the cylinder is the z-axis and the top and bottom of the cylinder are at z = b and z = 0. 
+(See Figure 7.35)
+We verify Guass's theorem for this vector field and solid region. 
+The boundary of D consists of three smooth pieces: (1) the bottom surface S₁ that is a portion of the plane z = 0 and oriented by the normal n₁ = -k, (2) the top surface S₂ that is a portion of the plane z = b and is oriented by the normal vector n₂ = k, and (3) a portion of the lateral cylinder S₃ given by the equation x² + y² = a² and oriented by the unit vector n₃ = (xi + yj)/a. 
+(The vector n₃ may be obtained by normalizing the gradient of f(x, y, z) = x² + y² that defines S₃ as a level set.)
+Then 
+
+			(Look at file Example-3_insert_function_1)
+
+since along S₁, z is 0; along S₂ z is equal to b; and along S₃, x² + y² = a². 
+Thus, 
+		(Look at file Example-3_insert_function_2)
+
+from familiar geometric formulas. 
+On the other hand, 
+
+		(Look at file Example-3_insert_function_3)
+
+which can be checked readily. 
+In general, if F = xi + yj + zk and D is a region to which Gauss's theorem applies, then 
+
+		(Look at file Example-3_insert_function_4)
+
+Therefore, we may use surface integrals to calculate volumes in much the same way that we used Green's theorem to calculate areas of plane regions by means of suitable line integrals. 
+(See 6.2, especially Examples 2 and 3)
