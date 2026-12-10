@@ -1,0 +1,18 @@
+Micheal Faraday observed empirically that the change in magnetic flux across a surface S equals the electromotive force around the boundary C of the surface. 
+THis relation can be written as 
+
+		(Faraday_induction_1)
+
+where Φ(t) = ∫∫(sub(s))B * dS, and C and S are oriented consistently. 
+(See Figure 7.58)
+If we apply Stokes's theorem to the line integral, we find that 
+
+		(Faraday_induction_2)
+
+Because equation (26) holds for arbitrary surfaces, we conclude that 
+
+		(Faraday_induction_3)
+
+
+
+

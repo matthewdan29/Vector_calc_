@@ -1,0 +1,69 @@
+A moving charge particle generates a magnetic field. 
+TO be specific, if a point charge of q coulombs is a position r₀ and is moving with velocity v, then the magnetic field is induces is 
+
+		(Look at file Magenetic_fields_1)
+
+In mks units, B is measured in teslas. 
+The constant μ₀ is known as the permeability of free space; in mks units 
+
+		(Look at file Magenetic_fields_2)
+
+In the case of a megnetic field that arises from a continuous, charge medium (such as electric current moving through a wire), rather than from a single moving charge, we replace q by a suitable charge density function p and the velocity of a single particle by the velocity vector field v of the charges. 
+Then we define the current density field J by 
+
+		(Look at file Magenetic_fields_3)
+
+In place of formula (13), we use the following definition for the megnetic field resulting from moving charges in a region D in space: 
+
+		(Look at file Magenetic_fields_4)
+
+In equation (15), as in equation (10), the integration is with respect to the variables constituting x. 
+As in equation (10), it is not obvious that the integrals in equation (15) are convergent if r ∈ D, but, in fact, they are. 
+
+Before continuing our calculations, we comment further regarding the current density field J. 
+The vector field J at a point is such that its magnitude is the current per unit area at that point, and its direction is that of the current flow. 
+It is not hard to see then that the total current I across an oriented surface S is given by the flux of J; that is, 
+
+		(Look at file Magenetic_fields_5)
+
+
+(See Figure 7.56)
+Returning to the magnetic field B in equation (15), we show that it can be identified as the curl of another vector field A (to be determined). 
+First, by direct calculation, 
+
+		(Look at file Magnetic_field_6)
+
+
+We rewrite equation (17) using the following standard (and readily verified) identity, where f is a scalar field and F a vector field (both of class C²): 
+
+		(Look at file Magnetic_field_7)
+
+Formula (18) is equivalent to 
+
+		(Look at file Magnetic_field_8)
+
+since J(x) is independent of r. 
+Hence, 
+
+		(Look at file Magnetic_field_9)
+
+as r does not contain any of the varibales of integration. 
+Consequently, 
+
+		B(r) = ∇ X A(r), 
+
+where 
+
+		(Look at file Megnetic_field_10)
+
+Thus, ∇ * B = ∇ * (∇ X A) and so, by theorem 4.4 in Chapter 3, we conclude that 
+
+
+		∇ * B = 0
+
+The intuiotive content of equation (20) is often expressed by saying that "magnetic monopoles" do not exist. 
+
+The vector field A in equation (19) furnishes an example of a vector potential of the field B. 
+
+
+

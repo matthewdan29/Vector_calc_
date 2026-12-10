@@ -1,0 +1,98 @@
+If E is an electric field, then the flux of E across a closed surface S is 
+
+		(Look at file Gauss_law_electric_1)
+
+Applying Gauss's theorem to formula (4), we find that 
+
+		(Look at file Gauss_law_electric_2)
+
+
+where D is the region enclosed by S. 
+If the electric field E is determined by a single point charge of q coulombs located at the origin, then E is given by 
+
+		(Look at file Gauss_law_electric_3)
+
+where x = xi + yj + zk. 
+In mks units, E is measured in volts/meter. 
+The constant ∈₀ is known as the permittivity of free space; its value (in mks units) is 
+
+		8.854 X 10^(-12) coulomb²/newton-meter². 
+
+For the electric field in equation (6), we can readily verify that ∇ * E = 0 wherever E is defined. 
+From formulas (4) and (5), if S is any surface that does not enclose the origin, then the flux of E across S is zero. 
+But now a question arises: How do we calculate the flux of the electirc field in equation (6) across surfaces that do enclose the origin?
+The trick is to find an appropriate way to exclude the origin from consideration. 
+To that end, first suppose that S(sub(b)) denotes a sphere of radius b centered at the origin (i.e., S(sub(b)) has equation x² + y² + z² = b²). 
+Then the outward unit normal to S(sub(b)) is 
+
+		(Gauss_law_electric_4)
+
+(See Figure 7.53)
+From equation (6)
+
+		(Guass_law_electric_5)
+
+On S(sub(b)), we have ||x|| = b, so that 
+
+		(Guass_law_electric_6)
+
+
+Now, suppose S is any surfae enlosing the origin. 
+Let S(sub(b)) be a small sphere centered at the origin and contained inside S. 
+Let D be the solid reigion in R³ between S(sub(b)) and S. 
+See Figure 7.54
+Note that ∇ * E = 0 throughout D, since D does not contain the origin. 
+(E is still defined as in equation (6))
+Orienting ∂D = S U S(sub(b)) with normals that point away from D, we obtain
+
+		(Gauss_law_electric_7)
+
+using Gauss's theorem. 
+We conclude that 
+
+		(Gauss_law_electric_8)
+
+for any surface that encloses the origin. 
+By modifiying equation (6) for E appropriately, we can show that formula (7) also holds for any closed surface containing a single point charge of q coulombs located anywhere. 
+(Note: The arguments just given hold for any inverse square law vector field F(x) = kx/||x||³, where k is a constant.)
+
+We can adapt the arguments just given to accommodate the case of n discrete point charges. 
+For i = 1,...,n, suppose a point charge of q(sub(i)) coulombs is located at position r(sub(i)). 
+The electric field E for this configuration is 
+
+		(Gauss_law_electric_9)
+
+For E as given in equation (8), we can calculate that ∇ * E = 0, except at x = r(sub(i)). 
+If S is any closed, piecewise smooth, outwardly-oriented surface containing the charges, then we may use Gauss's theorem to find the flux of E across S by taking n small spheres S₁, S₂,...,S(sub(n)), each enclosing a single point charge. 
+(See Figure 7.55)
+If D is the region inside S but outside all the spheres, we have, by choosing appropriate orientations and using Gauss's theorem 
+
+		(Gauss_law_electric_10_
+
+
+To establish Gauss's law, consider the case not of a electric field determined by discrete point charges, but rather of one determined by a continuous charge distribution given by a charge density p(x). 
+The total charge over a region D in space is 
+
+		(Gauss_law_electric_11)
+
+in equation (10), the integration occurs with respect to the varibales in x. 
+(Note: It is not all obvious that the integral used to define E(r) converges at points r ∈ D, where p(r) != 0, because at such points the triple integral in equation (10) is improper.
+See Exercise 20 in this section for an indication of how to deal with this issue)
+The integral form of Gauss's law, analogous to that of formula (9), is
+
+		(Gauss_law_electric_12)
+
+
+where S = ∂D. 
+If we apply Gauss's theorem to the left side of the formula (11), we find that 
+
+		(Gauss_law_electric_13)
+
+Since the region D is arbitrary, it may be "shrunk to a point"
+From this, we conclude that
+
+		(Guass_law_electric_14)
+
+Equation (12) is the differential form of Guass's Law
+
+

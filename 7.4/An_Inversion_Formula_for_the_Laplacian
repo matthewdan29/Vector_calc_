@@ -1,0 +1,26 @@
+Green's third formula is a type of inversion formula - a formula that enables us to recover the values of a function f by knowing certain integrals involving its gradient and Laplacian. 
+Green's third formula is mainly of technical intrest in proving further results. 
+We use it here to obtain an inversion formula for the Laplacian operator. 
+
+We begin by applying the Laplace ∇²(sub(r)) to Green's third formula: 
+
+		(Look at file Inversion_Formula_insert_1)
+
+The trick is to move ∇²(sub(r)) inside the surface integral, which is justified since x != r when x varies over S: 
+
+		(Look at file Inversion_Formula_insert_2)
+
+
+Therefore, the Laplacian of the original surface integral is 0.
+We may conclude from equation (3) that, for r in the interior of D, 
+
+		(Look at file Inversion_Formula_insert_3)
+
+Theorem 4.3 provides an inversion fromula for the Laplacian in the following sense: If ∇²f = ∂, then 
+
+		(Look at file Inversion_Formula_insert_4)
+
+where g is any hermonic function (i.e., g is such that ∇²g = 0). 
+That is, if the Laplacian of f is known, we can recover the function f itself, up to addition of harmonic function. 
+Finally, it can be shown that the result of Theorem 4.3 holds under considerably less stringent hypothese than having φ be the Laplacian of another function. 
+

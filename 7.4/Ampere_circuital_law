@@ -1,0 +1,46 @@
+If C is a closed loop enclosing a current I, then Ampere's law says that, up to a constant, the current through the loop is equal to the circulation of the magnetic field around C. 
+To be precise, 
+
+		(Look at figure Ampere_circuital_law_1)
+
+In equation (21), we assume that C is oriented so that C and I are related by a right-hand rule, that is, that they are related in the smae way that the orientation of C and the normal to any surface S that C bounds are related in Stoke's theorem. 
+(See Figure 7.57)
+From equation (16) for the total current, equation (21) may be rewritten as
+
+		(Look at figure Ampere_circuital_law_2)
+
+where S is any (piecewise smooth, oriented) surface bounded by C.
+Applying Stoke's theorem to the line integral, we obtain
+
+		(Look at figure Ampere_circuital_law_3)
+
+Since the loop C and surface S are arbitrary, we conclude that 
+
+		(Look at figure Ampere_circuital_law_4)
+
+Equation (22) is the differential form of Ampere's law in the static case (i.e., in the case where B and E are constant in time). 
+In the event that the magnetic and electric fields are time varying, we need to make some modifications. 
+The so-called equation of continuity, states that 
+
+		(Look at file Ampere_circuital_law_5)
+
+The difficulty is that if ∇ X B = μ₀J as in equation (22), then equation 23 implies that 
+
+		(Look at file Ampere_circuital_law_6)
+
+
+However, assuming B is of class C², we must have ∇ * (∇ X B) = 0, even in the case where p is not constant in time. 
+
+The simplest solution to this difficulty is to modify equation (22) by adding an extra term. 
+From Gauss's law, equation (12), we must have 
+
+		(Look at file Ampere_circuital_law_7)
+
+Thus, if we replace J by J + ∈₀ (∂E/∂t) in equation (22), then we can verify that ∇ * (∇ X B) = 0. 
+Hence, Ampere's law can be generalized as 
+
+		(Look at file Ampere_circuital_law_8)
+
+The term ∈₀(∂E/∂t) in equation (24), known as the displacement current density, was first postulated by James Clerk Maxwell in order to generalize Ampere's law to the nonstatic case. 
+(In this context, the original current density field J is known as the conduction current density)
+Equation (24) is not the only possible generalization of equation (22), but it is the simpliest one and is consistent with observation. 
